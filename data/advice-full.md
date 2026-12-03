@@ -49,7 +49,6 @@ Iš Out į sudėtį – Bruno Fernando; į Out – Mbaye Ndiaye.
 **🩹 Traumos**
 - Killian Hayes: tikėtina žais
 - Tadas Sedekerskis: nežais
-- Bruno Fernando: paaiškės prieš rungtynes
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Killian Hayes ~0)
