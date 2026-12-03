@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs DUB
@@ -28,7 +28,7 @@ Pakeitimai: į startą – Nigel Hayes-Davis, Jonas Valančiūnas; iš starto �
 ---
 
 ## HLA 2 Divizionas – Naujokas · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Dwayne Bacon (DUB, F) – ~21,2 FP @ ZAL
@@ -58,7 +58,7 @@ Pakeitimai: į startą – Dwayne Bacon, Sylvain Francisco; iš starto – Marcu
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Mfiondu Kabengele (DUB, C) – ~25,1 FP @ ZAL
@@ -86,7 +86,7 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Isaac Bonga.
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~23,8 FP vs PAR
@@ -94,14 +94,14 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Isaac Bonga.
 3. Sylvain Francisco (PAN, G) – ~16,8 FP @ BES
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~165,6 FP, dabartinė ~145,6 FP, **+20,1**)
-Startas: TJ Shorts II (C) ~27, Aliou Diarra ~23,8, Sylvain Francisco ~16,8, Nikola Mirotic ~16,8, Mbaye Ndiaye ~13,4
-6-as: Daniel Oturu ~17,9
-Suolas: Marcus Carr ~15,4, Nikola Milutinov ~11,2, Johnny Juzang ~10,4, Isaac Bonga ~8,9
+**📋 Siūloma sudėtis** (prognozė ~164,1 FP, dabartinė ~145,6 FP, **+18,6**)
+Startas: TJ Shorts II (C) ~27, Daniel Oturu ~17,9, Sylvain Francisco ~16,8, Nikola Mirotic ~16,8, Johnny Juzang ~10,4
+6-as: Aliou Diarra ~23,8
+Suolas: Marcus Carr ~15,4, Mbaye Ndiaye ~13,4, Nikola Milutinov ~11,2, Isaac Bonga ~8,9
 Out: Killian Hayes, Theo Maledon, Alec Peters
-Pakeitimai: į startą – Sylvain Francisco, Mbaye Ndiaye; iš starto – Johnny Juzang, Killian Hayes.
+Pakeitimai: į startą – Sylvain Francisco, Daniel Oturu; iš starto – Aliou Diarra, Killian Hayes.
 Iš Out į sudėtį – Daniel Oturu; į Out – Killian Hayes.
-6-u žaidėju (b-1) dėk Daniel Oturu vietoj Marcus Carr.
+6-u žaidėju (b-1) dėk Aliou Diarra vietoj Marcus Carr.
 
 **🩹 Traumos**
 - Killian Hayes: tikėtina žais – šiuo metu sudėtyje!
