@@ -46,8 +46,8 @@ Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 3. Dzanan Musa (DUB, G) – ~13,2 FP @ ZAL
 Kapitonas Andres Feliz jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~115 FP, dabartinė ~115 FP)
-Startas: Chima Moneke ~19,5, Andres Feliz (C) ~19, Roman Sorkin ~11,1, Chuma Okeke ~11,1, Tomas Satoransky ~3
+**📋 Siūloma sudėtis** (prognozė ~105 FP, dabartinė ~105 FP)
+Startas: Chima Moneke ~19,5, Andres Feliz (C) ~13, Chuma Okeke ~13, Roman Sorkin ~11,1, Tomas Satoransky ~3
 6-as: Armoni Brooks ~1
 Suolas: Mfiondu Kabengele ~25,1, Nigel Hayes-Davis ~15,5, Dzanan Musa ~13,2, Isaac Bonga ~8,9
 Out: Killian Hayes (jau žaidė), Tonye Jekiri (jau žaidė), Tadas Sedekerskis (jau žaidė)
@@ -72,8 +72,8 @@ Startinis penketas jau optimalus. ✅
 3. Nikola Milutinov (OLY, C) – ~11,2 FP vs ASV
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~135,3 FP, dabartinė ~135,3 FP)
-Startas: TJ Shorts II (C) ~25,5, Aliou Diarra ~23,8, Nikola Mirotic ~15,5, Johnny Juzang ~4,5, Killian Hayes ~0
+**📋 Siūloma sudėtis** (prognozė ~137,8 FP, dabartinė ~137,8 FP)
+Startas: TJ Shorts II (C) ~25,5, Aliou Diarra ~23,8, Nikola Mirotic ~15,5, Johnny Juzang ~4,5, Killian Hayes ~2,5
 6-as: Marcus Carr ~15,4
 Suolas: Sylvain Francisco ~16,8, Mbaye Ndiaye ~13,4, Nikola Milutinov ~11,2, Isaac Bonga ~8,9
 Out: Theo Maledon (jau žaidė), Daniel Oturu (jau žaidė), Alec Peters (jau žaidė)
