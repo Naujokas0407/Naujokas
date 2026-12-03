@@ -37,17 +37,17 @@ Pirmos rungtynės: 19:30, ketvirtadienis
 3. Bruno Fernando (IST, C) – ~18,1 FP vs VBC
 Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~175,5 FP, dabartinė ~154,4 FP, **+21,1**)
+**📋 Siūloma sudėtis** (prognozė ~175,5 FP, dabartinė ~168,8 FP, **+6,6**)
 Startas: TJ Shorts II (C) ~27, Dwayne Bacon ~21,2, Tonye Jekiri ~18, Sylvain Francisco ~16,8, Collin Malcolm ~15,6
 6-as: Bruno Fernando ~18,1
 Suolas: Daniel Oturu ~17,9, Nigel Hayes-Davis ~15,5, Marcus Carr ~15,4, Carsen Edwards ~14,4
 Out: Mbaye Ndiaye, Killian Hayes, Tadas Sedekerskis
 Pakeitimai: į startą – Dwayne Bacon, Sylvain Francisco; iš starto – Marcus Carr, Daniel Oturu.
-Iš Out į sudėtį – Carsen Edwards, Bruno Fernando; į Out – Killian Hayes, Mbaye Ndiaye.
-6-u žaidėju (b-1) dėk Bruno Fernando vietoj Killian Hayes.
+Iš Out į sudėtį – Bruno Fernando; į Out – Mbaye Ndiaye.
+6-u žaidėju (b-1) dėk Bruno Fernando vietoj Carsen Edwards.
 
 **🩹 Traumos**
-- Killian Hayes: tikėtina žais – šiuo metu sudėtyje!
+- Killian Hayes: tikėtina žais
 - Tadas Sedekerskis: nežais
 - Bruno Fernando: paaiškės prieš rungtynes
 
