@@ -51,12 +51,12 @@ Startinis penketas jau optimalus. ✅
 1. Mfiondu Kabengele (DUB, C) – ~25,1 FP @ ZAL
 2. Nigel Hayes-Davis (PAN, F) – ~15,5 FP @ BES
 3. Dzanan Musa (DUB, G) – ~13,2 FP @ ZAL
-Kapitonas Andres Feliz jau žaidžia – šį turą keisti nebegalima.
+Dabartinis kapitonas Mfiondu Kabengele – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~118,8 FP, dabartinė ~118,8 FP)
-Startas: Mfiondu Kabengele ~25,1, Chima Moneke ~19,5, Dzanan Musa ~13,2, Andres Feliz (C) ~13, Chuma Okeke ~13
-6-as: Armoni Brooks ~1
-Suolas: Nigel Hayes-Davis ~15,5, Roman Sorkin ~14,5, Isaac Bonga ~8,9, Tomas Satoransky ~3
+**📋 Siūloma sudėtis** (prognozė ~139 FP, dabartinė ~139 FP)
+Startas: Mfiondu Kabengele (C) ~25,1, Chima Moneke ~19,5, Nigel Hayes-Davis ~15,5, Dzanan Musa ~13,2, Andres Feliz ~13
+6-as: Roman Sorkin ~14,5
+Suolas: Chuma Okeke ~13, Isaac Bonga ~8,9, Tomas Satoransky ~3, Armoni Brooks ~1
 Out: Killian Hayes (jau žaidė), Tonye Jekiri (jau žaidė), Tadas Sedekerskis (jau žaidė)
 Startinis penketas jau optimalus. ✅
 
