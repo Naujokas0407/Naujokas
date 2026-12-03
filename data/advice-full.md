@@ -27,13 +27,20 @@ Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 3. Nigel Hayes-Davis (PAN, F) – ~15,5 FP @ BES
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
+**📋 Siūloma sudėtis** (prognozė ~194 FP, dabartinė ~194 FP)
+Startas: Collin Malcolm ~37,5, Daniel Oturu ~33, TJ Shorts II (C) ~25,5, Dwayne Bacon ~21,2, Sylvain Francisco ~16,8
+6-as: Nigel Hayes-Davis ~15,5
+Suolas: Carsen Edwards ~14,4, Mbaye Ndiaye ~13,4, Tonye Jekiri ~12, Marcus Carr ~-2
+Out: Killian Hayes (jau žaidė), Tadas Sedekerskis (jau žaidė), Bruno Fernando (jau žaidė)
+Startinis penketas jau optimalus. ✅
+
 **🩹 Traumos**
 - Tadas Sedekerskis: nežais
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Mbaye Ndiaye ~13,4)
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~179,4 : ~114,7
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~194 : ~114,7
 
 ---
 
