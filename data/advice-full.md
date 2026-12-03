@@ -33,7 +33,7 @@ Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Mbaye Ndiaye ~13,4)
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~202,7 : ~136,7
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~202,7 : ~119,5
 
 ---
 
@@ -46,8 +46,8 @@ Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 3. Dzanan Musa (DUB, G) – ~13,2 FP @ ZAL
 Kapitonas Andres Feliz jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~105 FP, dabartinė ~105 FP)
-Startas: Chima Moneke ~19,5, Andres Feliz (C) ~13, Chuma Okeke ~13, Roman Sorkin ~11,1, Tomas Satoransky ~3
+**📋 Siūloma sudėtis** (prognozė ~108,4 FP, dabartinė ~108,4 FP)
+Startas: Chima Moneke ~19,5, Roman Sorkin ~14,5, Andres Feliz (C) ~13, Chuma Okeke ~13, Tomas Satoransky ~3
 6-as: Armoni Brooks ~1
 Suolas: Mfiondu Kabengele ~25,1, Nigel Hayes-Davis ~15,5, Dzanan Musa ~13,2, Isaac Bonga ~8,9
 Out: Killian Hayes (jau žaidė), Tonye Jekiri (jau žaidė), Tadas Sedekerskis (jau žaidė)
