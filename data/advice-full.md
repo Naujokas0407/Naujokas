@@ -16,7 +16,6 @@ Pakeitimai: į startą – Nigel Hayes-Davis, Jonas Valančiūnas; iš starto �
 6-u žaidėju (b-1) dėk Aliou Diarra vietoj Chuma Okeke.
 
 **🩹 Traumos**
-- Killian Hayes: tikėtina žais – šiuo metu sudėtyje!
 - Alec Peters: nežais
 - Kevin Punter: nežais
 
@@ -45,7 +44,6 @@ Pakeitimai: į startą – Dwayne Bacon, Sylvain Francisco; iš starto – Tonye
 6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Carsen Edwards.
 
 **🩹 Traumos**
-- Killian Hayes: tikėtina žais
 - Tadas Sedekerskis: nežais
 
 **🛒 Laisvoji rinka**
@@ -75,7 +73,6 @@ Pakeitimai: į startą – Mfiondu Kabengele, Nigel Hayes-Davis; iš starto – 
 Iš Out į sudėtį – Tonye Jekiri; į Out – Isaac Bonga.
 
 **🩹 Traumos**
-- Killian Hayes: tikėtina žais
 - Tadas Sedekerskis: nežais
 
 **🛒 Laisvoji rinka**
