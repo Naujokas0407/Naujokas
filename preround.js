@@ -14,6 +14,9 @@ const fmt = t => new Date(t).toLocaleString("lt-LT", { timeZone: "Europe/Vilnius
 const sleep = ms => new Promise(r => setTimeout(r, Math.max(0, ms)));
 
 async function schedule() {
+  for (let i = 0; ; i++) { try { return await schedule1(); } catch (e) { if (i >= 4) throw e; console.log("BN neatsakė, bandau dar kartą:", e.message); await sleep(60e3); } }
+}
+async function schedule1() {
   const r = await fetch(BN, { method: "POST", headers: { "content-type": "application/json", "user-agent": "Mozilla/5.0 (draftlive)" }, body: JSON.stringify({ query: Q, variables: { l: LEAGUE } }) });
   const j = await r.json(); if (j.errors) throw new Error(j.errors.map(e => e.message).join("; "));
   return j.data.leagueRoundScheduleFromClient.rounds.map(rd => rd.matchdays.map(md => md.games.filter(g => !g.canceled && g.start).map(g => new Date(g.start).getTime()).sort((a, b) => a - b)).filter(x => x.length));

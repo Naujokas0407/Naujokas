@@ -1,0 +1,54 @@
+name: Nuolatinis atnaujinimas
+
+# GitHub suplanuoti paleidimai („cron“) vėluoja valandomis, todėl šis darbas pats sukasi ratu:
+# kas ~5 min. paleidžia update.js ir įrašo duomenis, o po ~5 val. 40 min. pats save paleidžia iš naujo.
+# Svetainė duomenis ima tiesiai iš saugyklos (raw), todėl Pages diegimo nereikia.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */4 * * *"   # atsarginis paleidimas, jei grandinė kada nors nutrūktų
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: loop
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Atnaujinti kas 5 min.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          end=$((SECONDS + 340*60))
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --rebase --autostash -X theirs || true
+            timeout 7m node update.js || echo "update.js klaida – bandysiu vėliau"
+            if [ -n "$(git status --porcelain -- data)" ]; then
+              git add -A data
+              git commit -q -m "Atnaujinti duomenys"
+              for i in 1 2 3 4 5; do
+                if git pull -q --rebase --autostash -X theirs && git push -q; then break; fi
+                sleep $((i * 5))
+              done
+            fi
+            sleep 270
+          done
+      - name: Paleisti kitą ratą
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run loop.yml --ref main || true
