@@ -33,7 +33,7 @@ Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Mbaye Ndiaye ~13,4)
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~202,7 : ~119,5
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~179,4 : ~114,7
 
 ---
 
@@ -72,9 +72,9 @@ Startinis penketas jau optimalus. ✅
 3. Nikola Milutinov (OLY, C) – ~11,2 FP vs ASV
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~137,8 FP, dabartinė ~137,8 FP)
-Startas: TJ Shorts II (C) ~25,5, Aliou Diarra ~23,8, Nikola Mirotic ~15,5, Johnny Juzang ~4,5, Killian Hayes ~2,5
-6-as: Marcus Carr ~15,4
+**📋 Siūloma sudėtis** (prognozė ~133,1 FP, dabartinė ~133,1 FP)
+Startas: Aliou Diarra ~36,5, TJ Shorts II (C) ~25,5, Nikola Mirotic ~15,5, Johnny Juzang ~4,5, Killian Hayes ~2,5
+6-as: Marcus Carr ~-2
 Suolas: Sylvain Francisco ~16,8, Mbaye Ndiaye ~13,4, Nikola Milutinov ~11,2, Isaac Bonga ~8,9
 Out: Theo Maledon (jau žaidė), Daniel Oturu (jau žaidė), Alec Peters (jau žaidė)
 Startinis penketas jau optimalus. ✅
