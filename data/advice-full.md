@@ -103,7 +103,6 @@ Pakeitimai: į startą – Marcus Carr; iš starto – Killian Hayes.
 6-u žaidėju (b-1) dėk Sylvain Francisco vietoj Marcus Carr.
 
 **🩹 Traumos**
-- Killian Hayes: tikėtina žais – šiuo metu sudėtyje!
 - Theo Maledon: nežais
 - Alec Peters: nežais
 
