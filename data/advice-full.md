@@ -46,8 +46,8 @@ Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 3. Dzanan Musa (DUB, G) – ~13,2 FP @ ZAL
 Kapitonas Andres Feliz jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~125,6 FP, dabartinė ~125,6 FP)
-Startas: Chima Moneke ~19,5, Andres Feliz (C) ~19, Tomas Satoransky ~13,6, Roman Sorkin ~11,1, Chuma Okeke ~11,1
+**📋 Siūloma sudėtis** (prognozė ~115 FP, dabartinė ~115 FP)
+Startas: Chima Moneke ~19,5, Andres Feliz (C) ~19, Roman Sorkin ~11,1, Chuma Okeke ~11,1, Tomas Satoransky ~3
 6-as: Armoni Brooks ~1
 Suolas: Mfiondu Kabengele ~25,1, Nigel Hayes-Davis ~15,5, Dzanan Musa ~13,2, Isaac Bonga ~8,9
 Out: Killian Hayes (jau žaidė), Tonye Jekiri (jau žaidė), Tadas Sedekerskis (jau žaidė)
