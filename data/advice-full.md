@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs DUB
@@ -28,7 +28,7 @@ Pakeitimai: į startą – Nigel Hayes-Davis, Jonas Valančiūnas; iš starto �
 ---
 
 ## HLA 2 Divizionas – Naujokas · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Dwayne Bacon (DUB, F) – ~21,2 FP @ ZAL
@@ -58,7 +58,7 @@ Pakeitimai: į startą – Dwayne Bacon, Sylvain Francisco; iš starto – Tonye
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Mfiondu Kabengele (DUB, C) – ~25,1 FP @ ZAL
@@ -86,7 +86,7 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Isaac Bonga.
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~23,8 FP vs PAR
