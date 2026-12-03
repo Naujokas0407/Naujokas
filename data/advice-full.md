@@ -34,8 +34,8 @@ Pakeitimai: į startą – Nigel Hayes-Davis, Jonas Valančiūnas; iš starto �
 3. Sylvain Francisco (PAN, G) – ~16,8 FP @ BES
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~172,9 FP, dabartinė ~168,8 FP, **+4,1**)
-Startas: TJ Shorts II (C) ~27, Dwayne Bacon ~21,2, Daniel Oturu ~17,9, Sylvain Francisco ~16,8, Collin Malcolm ~15,6
+**📋 Siūloma sudėtis** (prognozė ~191,7 FP, dabartinė ~187,6 FP, **+4,1**)
+Startas: Collin Malcolm ~37,5, TJ Shorts II (C) ~25,5, Dwayne Bacon ~21,2, Daniel Oturu ~17,9, Sylvain Francisco ~16,8
 6-as: Tonye Jekiri ~18
 Suolas: Nigel Hayes-Davis ~15,5, Marcus Carr ~15,4, Carsen Edwards ~14,4, Mbaye Ndiaye ~13,4
 Out: Killian Hayes (jau žaidė), Bruno Fernando (jau žaidė), Tadas Sedekerskis
@@ -50,7 +50,7 @@ Pakeitimai: į startą – Dwayne Bacon, Sylvain Francisco; iš starto – Tonye
 - Tyler Dorsey (OLY, G) ~14,6 FP vs ASV (vietoj Tadas Sedekerskis ~0)
 - Eugene Omoruyi (BES, C) ~13,9 FP vs PAN (vietoj Tadas Sedekerskis ~0)
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~172,9 : ~146,5
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~191,7 : ~146,5
 
 ---
 
