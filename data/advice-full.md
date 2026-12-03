@@ -33,7 +33,7 @@ Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Mbaye Ndiaye ~13,4)
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~187,6 : ~148,7
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~202,7 : ~148,7
 
 ---
 
