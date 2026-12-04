@@ -35,6 +35,7 @@ Out: Killian Hayes (jau žaidė), Tadas Sedekerskis (jau žaidė), Bruno Fernand
 Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
+- Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Tadas Sedekerskis: tikėtina žais
 
 **🛒 Laisvoji rinka**
@@ -87,6 +88,7 @@ Out: Theo Maledon (jau žaidė), Daniel Oturu (jau žaidė), Alec Peters (jau ž
 Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
+- Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Theo Maledon: neaišku
 - Alec Peters: neaišku
 
