@@ -15,20 +15,12 @@ Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 ⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
-
-**📋 Siūloma sudėtis** (prognozė ~201 FP, dabartinė ~201 FP)
-Startas: Collin Malcolm ~37,5, Daniel Oturu ~33, TJ Shorts II (C) ~25,5, Sylvain Francisco ~25,5, Dwayne Bacon ~18,5
-6-as: Nigel Hayes-Davis ~16,5
-Suolas: Carsen Edwards ~20, Tonye Jekiri ~12, Mbaye Ndiaye ~8, Marcus Carr ~-2
-Out: Killian Hayes (jau žaidė), Tadas Sedekerskis (jau žaidė), Bruno Fernando (jau žaidė)
-Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
+- Tadas Sedekerskis: tikėtina žais – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
-- Tadas Sedekerskis: tikėtina žais
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~201 : ~119
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~212,4 : ~119
 
 ---
 
