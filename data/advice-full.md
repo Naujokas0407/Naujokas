@@ -1,9 +1,7 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
-1. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs DUB
-2. Dzanan Musa (DUB, G) – ~13,2 FP @ ZAL
 Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
@@ -14,12 +12,10 @@ Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
-1. Dwayne Bacon (DUB, F) – ~21,2 FP @ ZAL
-2. Carsen Edwards (ZAL, G) – ~14,4 FP vs DUB
-3. Mbaye Ndiaye (OLY, F) – ~13,4 FP vs ASV
+1. Mbaye Ndiaye (OLY, F) – ~13,4 FP vs ASV
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~194 FP, dabartinė ~194 FP)
@@ -41,12 +37,10 @@ Startinis penketas jau optimalus. ✅
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
-1. Mfiondu Kabengele (DUB, C) – ~25,1 FP @ ZAL
-2. Dzanan Musa (DUB, G) – ~13,2 FP @ ZAL
-Dabartinis kapitonas Mfiondu Kabengele – geriausias pasirinkimas. ✅
+Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~139 FP, dabartinė ~139 FP)
 Startas: Mfiondu Kabengele (C) ~25,1, Chima Moneke ~19,5, Nigel Hayes-Davis ~15,5, Dzanan Musa ~13,2, Andres Feliz ~13
@@ -58,13 +52,10 @@ Startinis penketas jau optimalus. ✅
 **🩹 Traumos**
 - Tadas Sedekerskis: tikėtina žais
 
-**🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Dzanan Musa ~13,2)
-
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
 1. Mbaye Ndiaye (OLY, F) – ~13,4 FP vs ASV
