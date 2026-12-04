@@ -8,7 +8,7 @@
 Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
-- Alec Peters: nežais
+- Alec Peters: neaišku
 - Kevin Punter: nežais
 
 **🛒 Laisvoji rinka**
@@ -61,7 +61,7 @@ Out: Killian Hayes (jau žaidė), Tonye Jekiri (jau žaidė), Tadas Sedekerskis 
 Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
-- Tadas Sedekerskis: nežais
+- Tadas Sedekerskis: tikėtina žais
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Isaac Bonga ~8,9)
