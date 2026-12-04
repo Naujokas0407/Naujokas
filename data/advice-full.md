@@ -17,9 +17,9 @@ Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 **👑 Kapitonas**
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~194 FP, dabartinė ~194 FP)
-Startas: Collin Malcolm ~37,5, Daniel Oturu ~33, TJ Shorts II (C) ~25,5, Dwayne Bacon ~21,2, Sylvain Francisco ~16,8
-6-as: Nigel Hayes-Davis ~15,5
+**📋 Siūloma sudėtis** (prognozė ~203,6 FP, dabartinė ~203,6 FP)
+Startas: Collin Malcolm ~37,5, Daniel Oturu ~33, TJ Shorts II (C) ~25,5, Sylvain Francisco ~25,5, Dwayne Bacon ~21,2
+6-as: Nigel Hayes-Davis ~16,5
 Suolas: Carsen Edwards ~14,4, Mbaye Ndiaye ~13,4, Tonye Jekiri ~12, Marcus Carr ~-2
 Out: Killian Hayes (jau žaidė), Tadas Sedekerskis (jau žaidė), Bruno Fernando (jau žaidė)
 Startinis penketas jau optimalus. ✅
@@ -28,7 +28,7 @@ Startinis penketas jau optimalus. ✅
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Tadas Sedekerskis: tikėtina žais
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~194 : ~130,7
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~203,6 : ~130,7
 
 ---
 
@@ -38,10 +38,10 @@ Startinis penketas jau optimalus. ✅
 **👑 Kapitonas**
 Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~139 FP, dabartinė ~139 FP)
-Startas: Mfiondu Kabengele (C) ~25,1, Chima Moneke ~19,5, Nigel Hayes-Davis ~15,5, Dzanan Musa ~13,2, Andres Feliz ~13
+**📋 Siūloma sudėtis** (prognozė ~150,2 FP, dabartinė ~150,2 FP)
+Startas: Mfiondu Kabengele (C) ~25,1, Chima Moneke ~19,5, Nigel Hayes-Davis ~16,5, Dzanan Musa ~13,2, Andres Feliz ~13
 6-as: Roman Sorkin ~14,5
-Suolas: Chuma Okeke ~13, Isaac Bonga ~8,9, Tomas Satoransky ~3, Armoni Brooks ~1
+Suolas: Isaac Bonga ~29,5, Chuma Okeke ~13, Tomas Satoransky ~3, Armoni Brooks ~1
 Out: Killian Hayes (jau žaidė), Tonye Jekiri (jau žaidė), Tadas Sedekerskis (jau žaidė)
 Startinis penketas jau optimalus. ✅
 
