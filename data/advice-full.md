@@ -8,6 +8,7 @@
 Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
+- Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Alec Peters: neaišku
 - Kevin Punter: nežais
 
