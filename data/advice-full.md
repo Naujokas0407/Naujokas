@@ -17,10 +17,10 @@ Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 **👑 Kapitonas**
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~203,7 FP, dabartinė ~203,7 FP)
+**📋 Siūloma sudėtis** (prognozė ~201 FP, dabartinė ~201 FP)
 Startas: Collin Malcolm ~37,5, Daniel Oturu ~33, TJ Shorts II (C) ~25,5, Sylvain Francisco ~25,5, Dwayne Bacon ~18,5
 6-as: Nigel Hayes-Davis ~16,5
-Suolas: Carsen Edwards ~20, Mbaye Ndiaye ~13,4, Tonye Jekiri ~12, Marcus Carr ~-2
+Suolas: Carsen Edwards ~20, Tonye Jekiri ~12, Mbaye Ndiaye ~8, Marcus Carr ~-2
 Out: Killian Hayes (jau žaidė), Tadas Sedekerskis (jau žaidė), Bruno Fernando (jau žaidė)
 Startinis penketas jau optimalus. ✅
 
@@ -28,7 +28,7 @@ Startinis penketas jau optimalus. ✅
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Tadas Sedekerskis: tikėtina žais
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~203,7 : ~119
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~201 : ~119
 
 ---
 
@@ -56,9 +56,9 @@ Startinis penketas jau optimalus. ✅
 **👑 Kapitonas**
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~170,3 FP, dabartinė ~170,3 FP)
-Startas: Aliou Diarra ~36,5, TJ Shorts II (C) ~25,5, Sylvain Francisco ~25,5, Nikola Mirotic ~15,5, Mbaye Ndiaye ~13,4
-6-as: Nikola Milutinov ~11,2
+**📋 Siūloma sudėtis** (prognozė ~164,3 FP, dabartinė ~164,3 FP)
+Startas: Aliou Diarra ~36,5, TJ Shorts II (C) ~25,5, Sylvain Francisco ~25,5, Nikola Mirotic ~15,5, Mbaye Ndiaye ~8
+6-as: Nikola Milutinov ~10,5
 Suolas: Isaac Bonga ~29,5, Johnny Juzang ~4,5, Killian Hayes ~2,5, Marcus Carr ~-2
 Out: Theo Maledon (jau žaidė), Daniel Oturu (jau žaidė), Alec Peters (jau žaidė)
 Startinis penketas jau optimalus. ✅
