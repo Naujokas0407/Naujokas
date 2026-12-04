@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
 Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
@@ -12,10 +12,9 @@ Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-1. Mbaye Ndiaye (OLY, F) – ~13,4 FP vs ASV
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~194 FP, dabartinė ~194 FP)
@@ -29,15 +28,12 @@ Startinis penketas jau optimalus. ✅
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Tadas Sedekerskis: tikėtina žais
 
-**🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Mbaye Ndiaye ~13,4)
-
 **⚔️ Prieš Naujoji Akmenė:** prognozė ~194 : ~130,7
 
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
 Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
@@ -55,11 +51,9 @@ Startinis penketas jau optimalus. ✅
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 15 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-1. Mbaye Ndiaye (OLY, F) – ~13,4 FP vs ASV
-2. Nikola Milutinov (OLY, C) – ~11,2 FP vs ASV
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~151,3 FP, dabartinė ~151,3 FP)
@@ -73,9 +67,5 @@ Startinis penketas jau optimalus. ✅
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Theo Maledon: neaišku
 - Alec Peters: neaišku
-
-**🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Nikola Milutinov ~11,2)
-- Tyler Dorsey (OLY, G) ~14,6 FP vs ASV (vietoj Nikola Milutinov ~11,2)
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
