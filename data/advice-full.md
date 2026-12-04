@@ -40,7 +40,7 @@ Startinis penketas jau optimalus. ✅
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Mbaye Ndiaye ~13,4)
 
-**⚔️ Prieš Naujoji Akmenė:** prognozė ~194 : ~114,7
+**⚔️ Prieš Naujoji Akmenė:** prognozė ~194 : ~130,7
 
 ---
 
