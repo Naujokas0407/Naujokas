@@ -35,7 +35,7 @@ Out: Killian Hayes (jau žaidė), Tadas Sedekerskis (jau žaidė), Bruno Fernand
 Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
-- Tadas Sedekerskis: nežais
+- Tadas Sedekerskis: tikėtina žais
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Mbaye Ndiaye ~13,4)
@@ -87,8 +87,8 @@ Out: Theo Maledon (jau žaidė), Daniel Oturu (jau žaidė), Alec Peters (jau ž
 Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
-- Theo Maledon: nežais
-- Alec Peters: nežais
+- Theo Maledon: neaišku
+- Alec Peters: neaišku
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs ASV (vietoj Isaac Bonga ~8,9)
