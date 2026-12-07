@@ -86,21 +86,18 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 1. TJ Shorts II (VBC, G) – ~26,9 FP vs CZV
 2. Theo Maledon (RMB, G) – ~25 FP @ PRS
 3. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
-Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~179,1 FP, dabartinė ~155,2 FP, **+23,9**)
+**📋 Siūloma sudėtis** (prognozė ~190,4 FP, dabartinė ~176,3 FP, **+14,2**)
 Startas: TJ Shorts II (C) ~26,9, Theo Maledon ~25, Aliou Diarra ~24,7, Nikola Mirotic ~16,6, Mbaye Ndiaye ~13
 6-as: Daniel Oturu ~18,9
-Suolas: Sylvain Francisco ~17,4, Marcus Carr ~14,2, Alec Peters ~11,2, Nikola Milutinov ~11,1
-Out: Isaac Bonga, Johnny Juzang, Killian Hayes
-Pakeitimai: į startą – Theo Maledon; iš starto – Sylvain Francisco.
-Iš Out į sudėtį – Theo Maledon, Daniel Oturu, Alec Peters; į Out – Johnny Juzang, Killian Hayes, Isaac Bonga.
-6-u žaidėju (b-1) dėk Daniel Oturu vietoj Nikola Milutinov.
+Suolas: Sylvain Francisco ~17,4, Marcus Carr ~14,2, Alec Peters ~11,2, Nikola Milutinov ~11,1, Isaac Bonga ~10,5, Johnny Juzang ~9,8, Killian Hayes ~2,5
+Pakeitimai: į startą – Mbaye Ndiaye, Aliou Diarra; iš starto – Nikola Milutinov, Isaac Bonga, Sylvain Francisco, Alec Peters, Daniel Oturu.
+6-u žaidėju (b-1) dėk Daniel Oturu vietoj Mbaye Ndiaye.
 
 **🩹 Traumos**
+- Theo Maledon: neaišku – šiuo metu sudėtyje!
+- Alec Peters: abejotinas – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
-- Theo Maledon: neaišku
-- Alec Peters: abejotinas
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Killian Hayes ~2,5)
