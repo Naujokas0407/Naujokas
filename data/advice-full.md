@@ -6,21 +6,22 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 2. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs KBA
 3. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
 
-**📋 Siūloma sudėtis** (prognozė ~172,4 FP, dabartinė ~154,1 FP, **+18,3**)
-Startas: Aliou Diarra (C) ~24,7, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3
+**📋 Siūloma sudėtis** (prognozė ~183,5 FP, dabartinė ~172,3 FP, **+11,1**)
+Startas: Aliou Diarra (C) ~24,7, Andres Feliz ~18,6, Kevin Punter ~18,2, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6
 6-as: Jonas Valančiūnas ~24,4
-Suolas: Neal Sako ~16,3, Marcus Carr ~14,2, Alec Peters ~11,2, Chuma Okeke ~11,2, Juan Hernangomez ~10, Killian Hayes ~2,5, Kevin Punter ~0
-Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Kevin Punter, Alec Peters, Neal Sako.
+Suolas: Neal Sako ~16,3, Dzanan Musa ~14,3, Marcus Carr ~14,2, Alec Peters ~11,2, Chuma Okeke ~11,2, Juan Hernangomez ~10, Killian Hayes ~2,5
+Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Dzanan Musa, Alec Peters, Neal Sako.
 
 **🩹 Traumos**
-- Kevin Punter: nežais – šiuo metu sudėtyje!
-- Alec Peters: neaišku – šiuo metu sudėtyje!
+- Kevin Punter: abejotinas – šiuo metu sudėtyje!
+- Alec Peters: abejotinas – šiuo metu sudėtyje!
+- Chima Moneke: neaišku – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kevin Punter ~0)
-- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Kevin Punter ~0)
-- Tadas Sedekerskis (KBA, F) ~15,9 FP @ ZAL (vietoj Kevin Punter ~0)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Killian Hayes ~2,5)
+- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Killian Hayes ~2,5)
+- Tadas Sedekerskis (KBA, F) ~15,9 FP @ ZAL (vietoj Killian Hayes ~2,5)
 
 ---
 
@@ -69,6 +70,7 @@ Pakeitimai: į startą – Chima Moneke; iš starto – Isaac Bonga, Tomas Sator
 
 **🩹 Traumos**
 - Tadas Sedekerskis: tikėtina žais – šiuo metu sudėtyje!
+- Chima Moneke: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Zacharie Perrin (KBA, C) ~32,8 FP @ ZAL (vietoj Killian Hayes ~2,5)
@@ -98,7 +100,7 @@ Iš Out į sudėtį – Theo Maledon, Daniel Oturu, Alec Peters; į Out – John
 **🩹 Traumos**
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 - Theo Maledon: neaišku
-- Alec Peters: neaišku
+- Alec Peters: abejotinas
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Killian Hayes ~2,5)
