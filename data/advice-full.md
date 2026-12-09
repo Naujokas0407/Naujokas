@@ -95,7 +95,7 @@ Pakeitimai: į startą – Mbaye Ndiaye, Aliou Diarra; iš starto – Nikola Mil
 6-u žaidėju (b-1) dėk Daniel Oturu vietoj Mbaye Ndiaye.
 
 **🩹 Traumos**
-- Theo Maledon: neaišku – šiuo metu sudėtyje!
+- Theo Maledon: paaiškės prieš rungtynes – šiuo metu sudėtyje!
 - Alec Peters: abejotinas – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
