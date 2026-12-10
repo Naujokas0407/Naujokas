@@ -16,6 +16,7 @@ Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Dzanan
 - Kevin Punter: abejotinas – šiuo metu sudėtyje!
 - Alec Peters: nežais – šiuo metu sudėtyje!
 - Chima Moneke: neaišku – šiuo metu sudėtyje!
+- Aliou Diarra: neaišku – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
