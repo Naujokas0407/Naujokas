@@ -1,18 +1,18 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
-2. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
-3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
+2. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
+3. Dzanan Musa (DUB, G) – ~14,3 FP vs BES
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~153,2 FP, dabartinė ~146,5 FP, **+6,7**)
-Startas: Jonas Valančiūnas (C) ~24,4, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Marko Guduric ~10,3
+**📋 Siūloma sudėtis** (prognozė ~151 FP, dabartinė ~146,5 FP, **+4,5**)
+Startas: Jonas Valančiūnas (C) ~24,4, Andres Feliz ~18,6, Chima Moneke ~17,5, Chuma Okeke ~11,2, Marko Guduric ~10,3
 6-as: Aliou Diarra ~24,7
-Suolas: Dzanan Musa ~14,3, Chuma Okeke ~11,2, Juan Hernangomez ~10, Marcus Carr ~0
+Suolas: Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3, Juan Hernangomez ~10, Marcus Carr ~0
 Out: Alec Peters (jau žaidė), Neal Sako (jau žaidė), Kevin Punter
-Pakeitimai: į startą – Nigel Hayes-Davis; iš starto – Chuma Okeke.
+Startinis penketas jau optimalus. ✅
 6-u žaidėju (b-1) dėk Aliou Diarra vietoj Nigel Hayes-Davis.
 
 **🩹 Traumos**
@@ -29,7 +29,7 @@ Pakeitimai: į startą – Nigel Hayes-Davis; iš starto – Chuma Okeke.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
 
 **👑 Kapitonas**
 1. Dwayne Bacon (DUB, F) – ~21 FP vs BES
@@ -58,12 +58,12 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
 
 **👑 Kapitonas**
 1. Mfiondu Kabengele (DUB, C) – ~24,8 FP vs BES
-2. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
-3. Tonye Jekiri (PAR, C) – ~17,4 FP vs BAR
+2. Tonye Jekiri (PAR, C) – ~17,4 FP vs BAR
+3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
 Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~146,8 FP, dabartinė ~146,4 FP)
@@ -82,12 +82,12 @@ Iš Out į sudėtį – Roman Sorkin; į Out – Cory Joseph.
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
 
 **👑 Kapitonas**
-1. Theo Maledon (RMB, G) – ~25 FP @ PRS
-2. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
-3. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
+1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
+2. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
+3. Mbaye Ndiaye (OLY, F) – ~13 FP @ PAN
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~174,9 FP, dabartinė ~174 FP)
