@@ -5,26 +5,26 @@
 1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
 2. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
 3. Dzanan Musa (DUB, G) – ~14,3 FP vs BES
-Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
+Dabartinis kapitonas Aliou Diarra – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~113,1 FP, dabartinė ~108,6 FP, **+4,5**)
-Startas: Chima Moneke ~29,5, Jonas Valančiūnas (C) ~13,5, Marko Guduric ~6, Andres Feliz ~5,5, Chuma Okeke ~0,5
+**📋 Siūloma sudėtis** (prognozė ~124,1 FP, dabartinė ~138,2 FP)
+Startas: Chima Moneke ~29,5, Nigel Hayes-Davis (C) ~15,6, Dzanan Musa ~14,3, Jonas Valančiūnas ~13,5, Kevin Punter ~0
 6-as: Aliou Diarra ~24,7
-Suolas: Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3, Juan Hernangomez ~10, Marcus Carr ~0
-Out: Alec Peters (jau žaidė), Neal Sako (jau žaidė), Kevin Punter
-Startinis penketas jau optimalus. ✅
-6-u žaidėju (b-1) dėk Aliou Diarra vietoj Nigel Hayes-Davis.
+Suolas: Juan Hernangomez ~10, Marko Guduric ~6, Andres Feliz ~5,5, Chuma Okeke ~0,5
+Out: Alec Peters (jau žaidė), Neal Sako (jau žaidė), Marcus Carr
+Pakeitimai: į startą – Kevin Punter; iš starto – Aliou Diarra.
+6-u žaidėju (b-1) dėk Aliou Diarra vietoj Juan Hernangomez.
 
 **🩹 Traumos**
 - Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
-- Marcus Carr: nežais – šiuo metu sudėtyje!
+- Kevin Punter: nežais – šiuo metu sudėtyje!
+- Marcus Carr: nežais
 - Alec Peters: nežais
-- Kevin Punter: nežais
 
 **🛒 Laisvoji rinka**
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marcus Carr ~0)
-- Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Marcus Carr ~0)
-- Tyler Dorsey (OLY, G) ~14,6 FP @ PAN (vietoj Marcus Carr ~0)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kevin Punter ~0)
+- Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Kevin Punter ~0)
+- Tyler Dorsey (OLY, G) ~14,6 FP @ PAN (vietoj Kevin Punter ~0)
 
 ---
 
@@ -37,23 +37,23 @@ Startinis penketas jau optimalus. ✅
 3. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~134,2 FP, dabartinė ~125,5 FP, **+8,7**)
-Startas: Daniel Oturu ~33,5, TJ Shorts II (C) ~20, Collin Malcolm ~13, Tadas Sedekerskis ~7, Carsen Edwards ~4,5
-6-as: Bruno Fernando ~0,5
-Suolas: Dwayne Bacon ~21, Tonye Jekiri ~17,4, Sylvain Francisco ~17,4, Nigel Hayes-Davis ~15,6
+**📋 Siūloma sudėtis** (prognozė ~155,3 FP, dabartinė ~147,8 FP, **+7,5**)
+Startas: Daniel Oturu ~33,5, Dwayne Bacon ~21, TJ Shorts II (C) ~20, Sylvain Francisco ~17,4, Nigel Hayes-Davis ~15,6
+6-as: Collin Malcolm ~13
+Suolas: Tonye Jekiri ~17,4, Tadas Sedekerskis ~7, Carsen Edwards ~4,5, Bruno Fernando ~0,5
 Out: Mbaye Ndiaye, Killian Hayes, Marcus Carr
 Startinis penketas jau optimalus. ✅
-Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
+Iš Out į sudėtį – Tonye Jekiri; į Out – Killian Hayes.
 
 **🩹 Traumos**
-- Marcus Carr: nežais – šiuo metu sudėtyje!
+- Marcus Carr: nežais
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Marcus Carr ~0)
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marcus Carr ~0)
 - Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Marcus Carr ~0)
 
-**⚔️ Prieš ČiaPoniai:** prognozė ~134,2 : ~152,6
+**⚔️ Prieš ČiaPoniai:** prognozė ~155,3 : ~152,6
 
 ---
 
