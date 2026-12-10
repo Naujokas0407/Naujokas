@@ -7,8 +7,8 @@
 3. Dzanan Musa (DUB, G) – ~14,3 FP vs BES
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~129,1 FP, dabartinė ~124,6 FP, **+4,5**)
-Startas: Andres Feliz ~18,6, Chima Moneke ~17,5, Jonas Valančiūnas (C) ~13,5, Chuma Okeke ~11,2, Marko Guduric ~10,3
+**📋 Siūloma sudėtis** (prognozė ~124,8 FP, dabartinė ~120,3 FP, **+4,5**)
+Startas: Andres Feliz ~18,6, Chima Moneke ~17,5, Jonas Valančiūnas (C) ~13,5, Chuma Okeke ~11,2, Marko Guduric ~6
 6-as: Aliou Diarra ~24,7
 Suolas: Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3, Juan Hernangomez ~10, Marcus Carr ~0
 Out: Alec Peters (jau žaidė), Neal Sako (jau žaidė), Kevin Punter
