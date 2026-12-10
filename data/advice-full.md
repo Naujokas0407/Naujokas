@@ -66,13 +66,12 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Killian Hayes.
 3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
 Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~139,3 FP, dabartinė ~138,8 FP)
-Startas: Chima Moneke (C) ~29,5, Mfiondu Kabengele ~24,8, Armoni Brooks ~14,5, Tadas Sedekerskis ~7, Andres Feliz ~5,5
-6-as: Marko Guduric ~6
-Suolas: Tonye Jekiri ~17,4, Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~0,5
-Out: Kobi Simmons (jau žaidė), Cory Joseph, Isaac Bonga
+**📋 Siūloma sudėtis** (prognozė ~151,4 FP, dabartinė ~151,4 FP)
+Startas: Chima Moneke (C) ~29,5, Mfiondu Kabengele ~24,8, Nigel Hayes-Davis ~15,6, Armoni Brooks ~14,5, Cory Joseph ~10,5
+6-as: Tonye Jekiri ~17,4
+Suolas: Tadas Sedekerskis ~7, Marko Guduric ~6, Andres Feliz ~5,5, Chuma Okeke ~0,5
+Out: Kobi Simmons (jau žaidė), Roman Sorkin, Isaac Bonga
 Startinis penketas jau optimalus. ✅
-Iš Out į sudėtį – Roman Sorkin; į Out – Cory Joseph.
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Isaac Bonga ~10,5)
@@ -88,15 +87,16 @@ Iš Out į sudėtį – Roman Sorkin; į Out – Cory Joseph.
 1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
 2. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
 3. Mbaye Ndiaye (OLY, F) – ~13 FP @ PAN
-Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
+Dabartinis kapitonas Aliou Diarra – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~165,2 FP, dabartinė ~164,3 FP)
-Startas: Daniel Oturu ~33,5, TJ Shorts II (C) ~20, Theo Maledon ~18, Johnny Juzang ~11,5, Nikola Mirotic ~11,5
+**📋 Siūloma sudėtis** (prognozė ~158,9 FP, dabartinė ~171,9 FP)
+Startas: Daniel Oturu ~33,5, TJ Shorts II ~20, Theo Maledon ~18, Mbaye Ndiaye (C) ~13, Nikola Mirotic ~11,5
 6-as: Aliou Diarra ~24,7
-Suolas: Sylvain Francisco ~17,4, Mbaye Ndiaye ~13, Nikola Milutinov ~11,1, Isaac Bonga ~10,5
+Suolas: Sylvain Francisco ~17,4, Johnny Juzang ~11,5, Nikola Milutinov ~11,1, Isaac Bonga ~10,5
 Out: Alec Peters (jau žaidė), Kyle Allman, Marcus Carr
-Startinis penketas jau optimalus. ✅
+Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Aliou Diarra.
 Iš Out į sudėtį – Nikola Milutinov; į Out – Kyle Allman.
+6-u žaidėju (b-1) dėk Aliou Diarra vietoj Sylvain Francisco.
 
 **🩹 Traumos**
 - Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
