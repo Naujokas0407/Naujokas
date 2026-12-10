@@ -42,7 +42,6 @@ Pakeitimai: į startą – Bruno Fernando, Dwayne Bacon; iš starto – Tadas Se
 6-u žaidėju (b-1) dėk Daniel Oturu vietoj Bruno Fernando.
 
 **🩹 Traumos**
-- Tadas Sedekerskis: tikėtina žais – šiuo metu sudėtyje!
 - Marcus Carr: nežais – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
