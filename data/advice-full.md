@@ -7,8 +7,8 @@
 3. Dzanan Musa (DUB, G) – ~14,3 FP vs BES
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~151 FP, dabartinė ~146,5 FP, **+4,5**)
-Startas: Jonas Valančiūnas (C) ~24,4, Andres Feliz ~18,6, Chima Moneke ~17,5, Chuma Okeke ~11,2, Marko Guduric ~10,3
+**📋 Siūloma sudėtis** (prognozė ~129,1 FP, dabartinė ~124,6 FP, **+4,5**)
+Startas: Andres Feliz ~18,6, Chima Moneke ~17,5, Jonas Valančiūnas (C) ~13,5, Chuma Okeke ~11,2, Marko Guduric ~10,3
 6-as: Aliou Diarra ~24,7
 Suolas: Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3, Juan Hernangomez ~10, Marcus Carr ~0
 Out: Alec Peters (jau žaidė), Neal Sako (jau žaidė), Kevin Punter
@@ -37,8 +37,8 @@ Startinis penketas jau optimalus. ✅
 3. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~152,6 FP, dabartinė ~143,9 FP, **+8,7**)
-Startas: TJ Shorts II (C) ~26,9, Daniel Oturu ~18,9, Tadas Sedekerskis ~15,9, Carsen Edwards ~14,8, Collin Malcolm ~13
+**📋 Siūloma sudėtis** (prognozė ~133,5 FP, dabartinė ~124,8 FP, **+8,7**)
+Startas: TJ Shorts II (C) ~26,9, Daniel Oturu ~18,9, Collin Malcolm ~13, Tadas Sedekerskis ~7, Carsen Edwards ~4,5
 6-as: Bruno Fernando ~0,5
 Suolas: Dwayne Bacon ~21, Tonye Jekiri ~17,4, Sylvain Francisco ~17,4, Nigel Hayes-Davis ~15,6
 Out: Mbaye Ndiaye, Killian Hayes, Marcus Carr
@@ -53,7 +53,7 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marcus Carr ~0)
 - Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Marcus Carr ~0)
 
-**⚔️ Prieš ČiaPoniai:** prognozė ~152,6 : ~160,6
+**⚔️ Prieš ČiaPoniai:** prognozė ~133,5 : ~160,6
 
 ---
 
@@ -66,8 +66,8 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
 Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~146,8 FP, dabartinė ~146,4 FP)
-Startas: Mfiondu Kabengele ~24,8, Andres Feliz ~18,6, Chima Moneke (C) ~17,5, Tadas Sedekerskis ~15,9, Armoni Brooks ~14,5
+**📋 Siūloma sudėtis** (prognozė ~137,9 FP, dabartinė ~137,5 FP)
+Startas: Mfiondu Kabengele ~24,8, Andres Feliz ~18,6, Chima Moneke (C) ~17,5, Armoni Brooks ~14,5, Tadas Sedekerskis ~7
 6-as: Marko Guduric ~10,3
 Suolas: Tonye Jekiri ~17,4, Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2
 Out: Kobi Simmons (jau žaidė), Cory Joseph, Isaac Bonga
