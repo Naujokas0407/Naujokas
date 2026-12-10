@@ -7,8 +7,8 @@
 3. Dzanan Musa (DUB, G) – ~14,3 FP vs BES
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~136,9 FP, dabartinė ~132,3 FP, **+4,5**)
-Startas: Chima Moneke ~29,5, Andres Feliz ~18,6, Jonas Valančiūnas (C) ~13,5, Chuma Okeke ~11,2, Marko Guduric ~6
+**📋 Siūloma sudėtis** (prognozė ~113,1 FP, dabartinė ~108,6 FP, **+4,5**)
+Startas: Chima Moneke ~29,5, Jonas Valančiūnas (C) ~13,5, Marko Guduric ~6, Andres Feliz ~5,5, Chuma Okeke ~0,5
 6-as: Aliou Diarra ~24,7
 Suolas: Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3, Juan Hernangomez ~10, Marcus Carr ~0
 Out: Alec Peters (jau žaidė), Neal Sako (jau žaidė), Kevin Punter
@@ -66,10 +66,10 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
 Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~157,7 FP, dabartinė ~157,3 FP)
-Startas: Chima Moneke (C) ~29,5, Mfiondu Kabengele ~24,8, Andres Feliz ~18,6, Armoni Brooks ~14,5, Tadas Sedekerskis ~7
+**📋 Siūloma sudėtis** (prognozė ~139,3 FP, dabartinė ~138,8 FP)
+Startas: Chima Moneke (C) ~29,5, Mfiondu Kabengele ~24,8, Armoni Brooks ~14,5, Tadas Sedekerskis ~7, Andres Feliz ~5,5
 6-as: Marko Guduric ~6
-Suolas: Tonye Jekiri ~17,4, Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2
+Suolas: Tonye Jekiri ~17,4, Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~0,5
 Out: Kobi Simmons (jau žaidė), Cory Joseph, Isaac Bonga
 Startinis penketas jau optimalus. ✅
 Iš Out į sudėtį – Roman Sorkin; į Out – Cory Joseph.
@@ -90,8 +90,8 @@ Iš Out į sudėtį – Roman Sorkin; į Out – Cory Joseph.
 3. Mbaye Ndiaye (OLY, F) – ~13 FP @ PAN
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~172,2 FP, dabartinė ~171,3 FP)
-Startas: Daniel Oturu ~33,5, Theo Maledon ~25, TJ Shorts II (C) ~20, Johnny Juzang ~11,5, Nikola Mirotic ~11,5
+**📋 Siūloma sudėtis** (prognozė ~165,2 FP, dabartinė ~164,3 FP)
+Startas: Daniel Oturu ~33,5, TJ Shorts II (C) ~20, Theo Maledon ~18, Johnny Juzang ~11,5, Nikola Mirotic ~11,5
 6-as: Aliou Diarra ~24,7
 Suolas: Sylvain Francisco ~17,4, Mbaye Ndiaye ~13, Nikola Milutinov ~11,1, Isaac Bonga ~10,5
 Out: Alec Peters (jau žaidė), Kyle Allman, Marcus Carr
