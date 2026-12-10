@@ -6,22 +6,22 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 2. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs KBA
 3. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
 
-**📋 Siūloma sudėtis** (prognozė ~183,5 FP, dabartinė ~172,3 FP, **+11,1**)
+**📋 Siūloma sudėtis** (prognozė ~177,8 FP, dabartinė ~161,1 FP, **+16,7**)
 Startas: Aliou Diarra (C) ~24,7, Andres Feliz ~18,6, Kevin Punter ~18,2, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6
 6-as: Jonas Valančiūnas ~24,4
-Suolas: Neal Sako ~16,3, Dzanan Musa ~14,3, Marcus Carr ~14,2, Alec Peters ~11,2, Chuma Okeke ~11,2, Juan Hernangomez ~10, Killian Hayes ~2,5
+Suolas: Neal Sako ~16,3, Dzanan Musa ~14,3, Marcus Carr ~14,2, Chuma Okeke ~11,2, Juan Hernangomez ~10, Killian Hayes ~2,5, Alec Peters ~0
 Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Dzanan Musa, Alec Peters, Neal Sako.
 
 **🩹 Traumos**
 - Kevin Punter: abejotinas – šiuo metu sudėtyje!
-- Alec Peters: abejotinas – šiuo metu sudėtyje!
+- Alec Peters: nežais – šiuo metu sudėtyje!
 - Chima Moneke: neaišku – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Killian Hayes ~2,5)
-- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Killian Hayes ~2,5)
-- Tadas Sedekerskis (KBA, F) ~15,9 FP @ ZAL (vietoj Killian Hayes ~2,5)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Alec Peters ~0)
+- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Alec Peters ~0)
+- Tadas Sedekerskis (KBA, F) ~15,9 FP @ ZAL (vietoj Alec Peters ~0)
 
 ---
 
@@ -87,21 +87,21 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 2. Theo Maledon (RMB, G) – ~25 FP @ PRS
 3. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
 
-**📋 Siūloma sudėtis** (prognozė ~190,4 FP, dabartinė ~176,3 FP, **+14,2**)
+**📋 Siūloma sudėtis** (prognozė ~184,8 FP, dabartinė ~165,1 FP, **+19,8**)
 Startas: TJ Shorts II (C) ~26,9, Theo Maledon ~25, Aliou Diarra ~24,7, Nikola Mirotic ~16,6, Mbaye Ndiaye ~13
 6-as: Daniel Oturu ~18,9
-Suolas: Sylvain Francisco ~17,4, Marcus Carr ~14,2, Alec Peters ~11,2, Nikola Milutinov ~11,1, Isaac Bonga ~10,5, Johnny Juzang ~9,8, Killian Hayes ~2,5
+Suolas: Sylvain Francisco ~17,4, Marcus Carr ~14,2, Nikola Milutinov ~11,1, Isaac Bonga ~10,5, Johnny Juzang ~9,8, Killian Hayes ~2,5, Alec Peters ~0
 Pakeitimai: į startą – Mbaye Ndiaye, Aliou Diarra; iš starto – Nikola Milutinov, Isaac Bonga, Sylvain Francisco, Alec Peters, Daniel Oturu.
 6-u žaidėju (b-1) dėk Daniel Oturu vietoj Mbaye Ndiaye.
 
 **🩹 Traumos**
 - Theo Maledon: paaiškės prieš rungtynes – šiuo metu sudėtyje!
-- Alec Peters: abejotinas – šiuo metu sudėtyje!
+- Alec Peters: nežais – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Killian Hayes ~2,5)
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Killian Hayes ~2,5)
-- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Killian Hayes ~2,5)
+- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Alec Peters ~0)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Alec Peters ~0)
+- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Alec Peters ~0)
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
