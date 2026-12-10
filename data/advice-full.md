@@ -101,7 +101,6 @@ Iš Out į sudėtį – Nikola Milutinov; į Out – Kyle Allman.
 **🩹 Traumos**
 - Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
 - Marcus Carr: nežais
-- Theo Maledon: paaiškės prieš rungtynes – šiuo metu sudėtyje!
 - Alec Peters: nežais
 
 **🛒 Laisvoji rinka**
