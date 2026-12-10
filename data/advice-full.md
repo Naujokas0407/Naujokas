@@ -37,8 +37,8 @@ Startinis penketas jau optimalus. ✅
 3. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~133,5 FP, dabartinė ~124,8 FP, **+8,7**)
-Startas: TJ Shorts II (C) ~26,9, Daniel Oturu ~18,9, Collin Malcolm ~13, Tadas Sedekerskis ~7, Carsen Edwards ~4,5
+**📋 Siūloma sudėtis** (prognozė ~148,1 FP, dabartinė ~139,4 FP, **+8,7**)
+Startas: Daniel Oturu ~33,5, TJ Shorts II (C) ~26,9, Collin Malcolm ~13, Tadas Sedekerskis ~7, Carsen Edwards ~4,5
 6-as: Bruno Fernando ~0,5
 Suolas: Dwayne Bacon ~21, Tonye Jekiri ~17,4, Sylvain Francisco ~17,4, Nigel Hayes-Davis ~15,6
 Out: Mbaye Ndiaye, Killian Hayes, Marcus Carr
@@ -53,7 +53,7 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marcus Carr ~0)
 - Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Marcus Carr ~0)
 
-**⚔️ Prieš ČiaPoniai:** prognozė ~133,5 : ~160,6
+**⚔️ Prieš ČiaPoniai:** prognozė ~148,1 : ~153,4
 
 ---
 
@@ -90,8 +90,8 @@ Iš Out į sudėtį – Roman Sorkin; į Out – Cory Joseph.
 3. Mbaye Ndiaye (OLY, F) – ~13 FP @ PAN
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~176,6 FP, dabartinė ~175,7 FP)
-Startas: TJ Shorts II (C) ~26,9, Theo Maledon ~25, Daniel Oturu ~18,9, Nikola Mirotic ~16,6, Johnny Juzang ~11,5
+**📋 Siūloma sudėtis** (prognozė ~191,2 FP, dabartinė ~190,3 FP)
+Startas: Daniel Oturu ~33,5, TJ Shorts II (C) ~26,9, Theo Maledon ~25, Nikola Mirotic ~16,6, Johnny Juzang ~11,5
 6-as: Aliou Diarra ~24,7
 Suolas: Sylvain Francisco ~17,4, Mbaye Ndiaye ~13, Nikola Milutinov ~11,1, Isaac Bonga ~10,5
 Out: Alec Peters (jau žaidė), Kyle Allman, Marcus Carr
