@@ -6,11 +6,12 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 2. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs KBA
 3. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
 
-**📋 Siūloma sudėtis** (prognozė ~166,8 FP, dabartinė ~142,9 FP, **+23,9**)
+**📋 Siūloma sudėtis** (prognozė ~170,7 FP, dabartinė ~139,8 FP, **+30,9**)
 Startas: Aliou Diarra (C) ~24,7, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3
 6-as: Jonas Valančiūnas ~24,4
-Suolas: Neal Sako ~16,3, Marcus Carr ~14,2, Chuma Okeke ~11,2, Juan Hernangomez ~10, Killian Hayes ~2,5, Kevin Punter ~0, Alec Peters ~0
-Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Kevin Punter, Alec Peters, Neal Sako.
+Suolas: Neal Sako ~16,3, Marcus Carr ~14,2, Chuma Okeke ~11,2, Marko Guduric ~10,3, Juan Hernangomez ~10, Kevin Punter ~0, Alec Peters ~0
+Pakeitimai: į startą – Chima Moneke, Aliou Diarra; iš starto – Juan Hernangomez, Marko Guduric, Kevin Punter, Alec Peters, Neal Sako.
+6-u žaidėju (b-1) dėk Jonas Valančiūnas vietoj Chima Moneke.
 
 **🩹 Traumos**
 - Kevin Punter: nežais – šiuo metu sudėtyje!
@@ -22,7 +23,7 @@ Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Kevin 
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kevin Punter ~0)
 - Mike James (IST, G) ~16,3 FP @ FBT (vietoj Kevin Punter ~0)
-- Tadas Sedekerskis (KBA, F) ~15,9 FP @ ZAL (vietoj Kevin Punter ~0)
+- Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Kevin Punter ~0)
 
 ---
 
@@ -88,10 +89,10 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 2. Theo Maledon (RMB, G) – ~25 FP @ PRS
 3. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
 
-**📋 Siūloma sudėtis** (prognozė ~184,8 FP, dabartinė ~165,1 FP, **+19,8**)
+**📋 Siūloma sudėtis** (prognozė ~188,2 FP, dabartinė ~168,5 FP, **+19,8**)
 Startas: TJ Shorts II (C) ~26,9, Theo Maledon ~25, Aliou Diarra ~24,7, Nikola Mirotic ~16,6, Mbaye Ndiaye ~13
 6-as: Daniel Oturu ~18,9
-Suolas: Sylvain Francisco ~17,4, Marcus Carr ~14,2, Nikola Milutinov ~11,1, Isaac Bonga ~10,5, Johnny Juzang ~9,8, Killian Hayes ~2,5, Alec Peters ~0
+Suolas: Sylvain Francisco ~17,4, Marcus Carr ~14,2, Nikola Milutinov ~11,1, Isaac Bonga ~10,5, Johnny Juzang ~9,8, Kyle Allman ~9,3, Alec Peters ~0
 Pakeitimai: į startą – Mbaye Ndiaye, Aliou Diarra; iš starto – Nikola Milutinov, Isaac Bonga, Sylvain Francisco, Alec Peters, Daniel Oturu.
 6-u žaidėju (b-1) dėk Daniel Oturu vietoj Mbaye Ndiaye.
 
