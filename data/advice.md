@@ -16,7 +16,6 @@ Pakeitimai: į startą – Chima Moneke, Aliou Diarra; iš starto – Juan Herna
 **🩹 Traumos**
 - Kevin Punter: nežais – šiuo metu sudėtyje!
 - Alec Peters: nežais – šiuo metu sudėtyje!
-- Chima Moneke: neaišku – šiuo metu sudėtyje!
 - Aliou Diarra: neaišku – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
@@ -72,7 +71,6 @@ Pakeitimai: į startą – Chima Moneke; iš starto – Marko Guduric, Isaac Bon
 
 **🩹 Traumos**
 - Tadas Sedekerskis: tikėtina žais – šiuo metu sudėtyje!
-- Chima Moneke: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Kobi Simmons ~9,4)
