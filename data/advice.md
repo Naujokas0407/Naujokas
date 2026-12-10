@@ -69,9 +69,6 @@ Suolas: Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2, Cory Jos
 Pakeitimai: į startą – Chima Moneke; iš starto – Marko Guduric, Isaac Bonga, Nigel Hayes-Davis, Roman Sorkin.
 6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Chima Moneke.
 
-**🩹 Traumos**
-- Tadas Sedekerskis: tikėtina žais – šiuo metu sudėtyje!
-
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Kobi Simmons ~9,4)
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kobi Simmons ~9,4)
