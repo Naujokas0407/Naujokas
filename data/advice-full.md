@@ -66,9 +66,9 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
 Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~137,9 FP, dabartinė ~137,5 FP)
+**📋 Siūloma sudėtis** (prognozė ~133,6 FP, dabartinė ~133,2 FP)
 Startas: Mfiondu Kabengele ~24,8, Andres Feliz ~18,6, Chima Moneke (C) ~17,5, Armoni Brooks ~14,5, Tadas Sedekerskis ~7
-6-as: Marko Guduric ~10,3
+6-as: Marko Guduric ~6
 Suolas: Tonye Jekiri ~17,4, Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2
 Out: Kobi Simmons (jau žaidė), Cory Joseph, Isaac Bonga
 Startinis penketas jau optimalus. ✅
