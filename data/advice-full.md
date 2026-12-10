@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, ketvirtadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
@@ -30,12 +30,12 @@ Iš Out į sudėtį – Neal Sako; į Out – Marcus Carr.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,9 FP vs CZV
 2. Dwayne Bacon (DUB, F) – ~21 FP vs BES
-3. Daniel Oturu (HTA, C) – ~18,9 FP vs ASV
+3. Tonye Jekiri (PAR, C) – ~17,4 FP vs BAR
 Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
 **📋 Siūloma sudėtis** (prognozė ~174,1 FP, dabartinė ~165,4 FP, **+8,7**)
@@ -59,7 +59,7 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, ketvirtadienis
 
 **👑 Kapitonas**
 1. Mfiondu Kabengele (DUB, C) – ~24,8 FP vs BES
@@ -84,7 +84,7 @@ Iš Out į sudėtį – Roman Sorkin; į Out – Marko Guduric.
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,9 FP vs CZV
@@ -93,13 +93,12 @@ Iš Out į sudėtį – Roman Sorkin; į Out – Marko Guduric.
 Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
 **📋 Siūloma sudėtis** (prognozė ~174,9 FP, dabartinė ~174 FP)
-Startas: TJ Shorts II (C) ~26,9, Theo Maledon ~25, Aliou Diarra ~24,7, Nikola Mirotic ~16,6, Johnny Juzang ~9,8
-6-as: Daniel Oturu ~18,9
+Startas: TJ Shorts II (C) ~26,9, Theo Maledon ~25, Daniel Oturu ~18,9, Nikola Mirotic ~16,6, Johnny Juzang ~9,8
+6-as: Aliou Diarra ~24,7
 Suolas: Sylvain Francisco ~17,4, Mbaye Ndiaye ~13, Nikola Milutinov ~11,1, Isaac Bonga ~10,5
 Out: Kyle Allman, Marcus Carr, Alec Peters
-Pakeitimai: į startą – Aliou Diarra; iš starto – Daniel Oturu.
+Startinis penketas jau optimalus. ✅
 Iš Out į sudėtį – Nikola Milutinov; į Out – Kyle Allman.
-6-u žaidėju (b-1) dėk Daniel Oturu vietoj Aliou Diarra.
 
 **🩹 Traumos**
 - Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
