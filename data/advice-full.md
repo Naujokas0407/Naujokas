@@ -1,20 +1,20 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
-2. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs KBA
-3. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
-Dabar kapitonas – Jonas Valančiūnas (~24,4 FP). Siūlau keisti į Aliou Diarra.
+2. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
+3. Chima Moneke (CZV, F) – ~17,5 FP @ VBC
+Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~163,6 FP, dabartinė ~146,5 FP, **+17,1**)
-Startas: Aliou Diarra (C) ~24,7, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3
-6-as: Jonas Valančiūnas ~24,4
+**📋 Siūloma sudėtis** (prognozė ~163,3 FP, dabartinė ~146,5 FP, **+16,8**)
+Startas: Jonas Valančiūnas (C) ~24,4, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3
+6-as: Aliou Diarra ~24,7
 Suolas: Neal Sako ~16,3, Chuma Okeke ~11,2, Marko Guduric ~10,3, Juan Hernangomez ~10
 Out: Marcus Carr, Alec Peters, Kevin Punter
-Pakeitimai: į startą – Aliou Diarra, Nigel Hayes-Davis, Dzanan Musa; iš starto – Jonas Valančiūnas, Marko Guduric, Chuma Okeke.
+Pakeitimai: į startą – Nigel Hayes-Davis, Dzanan Musa; iš starto – Marko Guduric, Chuma Okeke.
 Iš Out į sudėtį – Neal Sako; į Out – Marcus Carr.
-6-u žaidėju (b-1) dėk Jonas Valančiūnas vietoj Nigel Hayes-Davis.
+6-u žaidėju (b-1) dėk Aliou Diarra vietoj Nigel Hayes-Davis.
 
 **🩹 Traumos**
 - Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
@@ -30,7 +30,7 @@ Iš Out į sudėtį – Neal Sako; į Out – Marcus Carr.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,9 FP vs CZV
@@ -38,12 +38,12 @@ Iš Out į sudėtį – Neal Sako; į Out – Marcus Carr.
 3. Daniel Oturu (HTA, C) – ~18,9 FP vs ASV
 Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~178 FP, dabartinė ~165,4 FP, **+12,6**)
-Startas: TJ Shorts II (C) ~26,9, Dwayne Bacon ~21, Daniel Oturu ~18,9, Sylvain Francisco ~17,4, Collin Malcolm ~17,1
+**📋 Siūloma sudėtis** (prognozė ~174,1 FP, dabartinė ~165,4 FP, **+8,7**)
+Startas: TJ Shorts II (C) ~26,9, Daniel Oturu ~18,9, Collin Malcolm ~17,1, Tadas Sedekerskis ~15,9, Carsen Edwards ~14,8
 6-as: Bruno Fernando ~17,9
-Suolas: Tonye Jekiri ~17,4, Tadas Sedekerskis ~15,9, Nigel Hayes-Davis ~15,6, Carsen Edwards ~14,8
+Suolas: Dwayne Bacon ~21, Tonye Jekiri ~17,4, Sylvain Francisco ~17,4, Nigel Hayes-Davis ~15,6
 Out: Mbaye Ndiaye, Killian Hayes, Marcus Carr
-Pakeitimai: į startą – Dwayne Bacon, Sylvain Francisco; iš starto – Carsen Edwards, Tadas Sedekerskis.
+Startinis penketas jau optimalus. ✅
 Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 
 **🩹 Traumos**
@@ -54,12 +54,12 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marcus Carr ~0)
 - Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Marcus Carr ~0)
 
-**⚔️ Prieš ČiaPoniai:** prognozė ~178 : ~160,6
+**⚔️ Prieš ČiaPoniai:** prognozė ~174,1 : ~160,6
 
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Mfiondu Kabengele (DUB, C) – ~24,8 FP vs BES
@@ -71,20 +71,20 @@ Dabar kapitonas – Chima Moneke (~17,5 FP). Siūlau keisti į Mfiondu Kabengele
 Startas: Mfiondu Kabengele (C) ~24,8, Andres Feliz ~18,6, Chima Moneke ~17,5, Tadas Sedekerskis ~15,9, Armoni Brooks ~14,5
 6-as: Tonye Jekiri ~17,4
 Suolas: Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2, Cory Joseph ~10,5
-Out: Isaac Bonga, Marko Guduric, Kobi Simmons
+Out: Kobi Simmons (jau žaidė), Isaac Bonga, Marko Guduric
 Startinis penketas jau optimalus. ✅
 Iš Out į sudėtį – Roman Sorkin; į Out – Marko Guduric.
 6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Marko Guduric.
 
 **🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Kobi Simmons ~9,4)
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kobi Simmons ~9,4)
-- Kenneth Faried (KBA, C) ~17,7 FP @ ZAL (vietoj Kobi Simmons ~9,4)
+- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Marko Guduric ~10,3)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marko Guduric ~10,3)
+- Tyler Dorsey (OLY, G) ~14,6 FP @ PAN (vietoj Marko Guduric ~10,3)
 
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,9 FP vs CZV
