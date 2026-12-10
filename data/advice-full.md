@@ -63,21 +63,21 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 2. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
 3. Chima Moneke (CZV, F) – ~17,5 FP @ VBC
 
-**📋 Siūloma sudėtis** (prognozė ~172,6 FP, dabartinė ~162,6 FP, **+10**)
+**📋 Siūloma sudėtis** (prognozė ~172,9 FP, dabartinė ~163,2 FP, **+9,7**)
 Startas: Mfiondu Kabengele (C) ~24,8, Andres Feliz ~18,6, Chima Moneke ~17,5, Tadas Sedekerskis ~15,9, Armoni Brooks ~14,5
 6-as: Tonye Jekiri ~17,4
-Suolas: Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3, Tomas Satoransky ~12,9, Roman Sorkin ~11,3, Chuma Okeke ~11,2, Isaac Bonga ~10,5, Killian Hayes ~2,5
-Pakeitimai: į startą – Chima Moneke; iš starto – Isaac Bonga, Tomas Satoransky, Dzanan Musa, Nigel Hayes-Davis.
-6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Roman Sorkin.
+Suolas: Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2, Cory Joseph ~10,5, Isaac Bonga ~10,5, Marko Guduric ~10,3, Kobi Simmons ~9,4
+Pakeitimai: į startą – Chima Moneke; iš starto – Marko Guduric, Isaac Bonga, Nigel Hayes-Davis, Roman Sorkin.
+6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Chima Moneke.
 
 **🩹 Traumos**
 - Tadas Sedekerskis: tikėtina žais – šiuo metu sudėtyje!
 - Chima Moneke: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Zacharie Perrin (KBA, C) ~32,8 FP @ ZAL (vietoj Killian Hayes ~2,5)
-- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Killian Hayes ~2,5)
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Killian Hayes ~2,5)
+- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Kobi Simmons ~9,4)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kobi Simmons ~9,4)
+- Kenneth Faried (KBA, C) ~17,7 FP @ ZAL (vietoj Kobi Simmons ~9,4)
 
 ---
 
