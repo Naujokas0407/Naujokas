@@ -6,23 +6,23 @@ Pirmos rungtynės: 19:45, ketvirtadienis
 2. Jonas Valančiūnas (ZAL, C) – ~24,4 FP vs KBA
 3. Andres Feliz (RMB, G) – ~18,6 FP @ PRS
 
-**📋 Siūloma sudėtis** (prognozė ~177,8 FP, dabartinė ~161,1 FP, **+16,7**)
-Startas: Aliou Diarra (C) ~24,7, Andres Feliz ~18,6, Kevin Punter ~18,2, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6
+**📋 Siūloma sudėtis** (prognozė ~166,8 FP, dabartinė ~142,9 FP, **+23,9**)
+Startas: Aliou Diarra (C) ~24,7, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3
 6-as: Jonas Valančiūnas ~24,4
-Suolas: Neal Sako ~16,3, Dzanan Musa ~14,3, Marcus Carr ~14,2, Chuma Okeke ~11,2, Juan Hernangomez ~10, Killian Hayes ~2,5, Alec Peters ~0
-Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Dzanan Musa, Alec Peters, Neal Sako.
+Suolas: Neal Sako ~16,3, Marcus Carr ~14,2, Chuma Okeke ~11,2, Juan Hernangomez ~10, Killian Hayes ~2,5, Kevin Punter ~0, Alec Peters ~0
+Pakeitimai: į startą – Aliou Diarra; iš starto – Juan Hernangomez, Kevin Punter, Alec Peters, Neal Sako.
 
 **🩹 Traumos**
-- Kevin Punter: abejotinas – šiuo metu sudėtyje!
+- Kevin Punter: nežais – šiuo metu sudėtyje!
 - Alec Peters: nežais – šiuo metu sudėtyje!
 - Chima Moneke: neaišku – šiuo metu sudėtyje!
 - Aliou Diarra: neaišku – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Alec Peters ~0)
-- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Alec Peters ~0)
-- Tadas Sedekerskis (KBA, F) ~15,9 FP @ ZAL (vietoj Alec Peters ~0)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kevin Punter ~0)
+- Mike James (IST, G) ~16,3 FP @ FBT (vietoj Kevin Punter ~0)
+- Tadas Sedekerskis (KBA, F) ~15,9 FP @ ZAL (vietoj Kevin Punter ~0)
 
 ---
 
