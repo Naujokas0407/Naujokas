@@ -7,12 +7,12 @@
 3. Chima Moneke (CZV, F) – ~17,5 FP @ VBC
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~163,3 FP, dabartinė ~146,5 FP, **+16,8**)
-Startas: Jonas Valančiūnas (C) ~24,4, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Dzanan Musa ~14,3
+**📋 Siūloma sudėtis** (prognozė ~161,4 FP, dabartinė ~146,5 FP, **+14,9**)
+Startas: Jonas Valančiūnas (C) ~24,4, Andres Feliz ~18,6, Chima Moneke ~17,5, Nigel Hayes-Davis ~15,6, Marko Guduric ~10,3
 6-as: Aliou Diarra ~24,7
-Suolas: Neal Sako ~16,3, Chuma Okeke ~11,2, Marko Guduric ~10,3, Juan Hernangomez ~10
-Out: Marcus Carr, Alec Peters, Kevin Punter
-Pakeitimai: į startą – Nigel Hayes-Davis, Dzanan Musa; iš starto – Marko Guduric, Chuma Okeke.
+Suolas: Neal Sako ~16,3, Dzanan Musa ~14,3, Chuma Okeke ~11,2, Juan Hernangomez ~10
+Out: Alec Peters (jau žaidė), Marcus Carr, Kevin Punter
+Pakeitimai: į startą – Nigel Hayes-Davis; iš starto – Chuma Okeke.
 Iš Out į sudėtį – Neal Sako; į Out – Marcus Carr.
 6-u žaidėju (b-1) dėk Aliou Diarra vietoj Nigel Hayes-Davis.
 
@@ -67,19 +67,18 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Marcus Carr.
 3. Chima Moneke (CZV, F) – ~17,5 FP @ VBC
 Dabar kapitonas – Chima Moneke (~17,5 FP). Siūlau keisti į Mfiondu Kabengele.
 
-**📋 Siūloma sudėtis** (prognozė ~157,8 FP, dabartinė ~146,4 FP, **+11,4**)
+**📋 Siūloma sudėtis** (prognozė ~154,2 FP, dabartinė ~146,4 FP, **+7,8**)
 Startas: Mfiondu Kabengele (C) ~24,8, Andres Feliz ~18,6, Chima Moneke ~17,5, Tadas Sedekerskis ~15,9, Armoni Brooks ~14,5
-6-as: Tonye Jekiri ~17,4
-Suolas: Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2, Cory Joseph ~10,5
-Out: Kobi Simmons (jau žaidė), Isaac Bonga, Marko Guduric
+6-as: Marko Guduric ~10,3
+Suolas: Tonye Jekiri ~17,4, Nigel Hayes-Davis ~15,6, Roman Sorkin ~11,3, Chuma Okeke ~11,2
+Out: Kobi Simmons (jau žaidė), Cory Joseph, Isaac Bonga
 Startinis penketas jau optimalus. ✅
-Iš Out į sudėtį – Roman Sorkin; į Out – Marko Guduric.
-6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Marko Guduric.
+Iš Out į sudėtį – Roman Sorkin; į Out – Cory Joseph.
 
 **🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Marko Guduric ~10,3)
-- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marko Guduric ~10,3)
-- Tyler Dorsey (OLY, G) ~14,6 FP @ PAN (vietoj Marko Guduric ~10,3)
+- Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Isaac Bonga ~10,5)
+- Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Isaac Bonga ~10,5)
+- Tyler Dorsey (OLY, G) ~14,6 FP @ PAN (vietoj Isaac Bonga ~10,5)
 
 ---
 
@@ -96,7 +95,7 @@ Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 Startas: TJ Shorts II (C) ~26,9, Theo Maledon ~25, Daniel Oturu ~18,9, Nikola Mirotic ~16,6, Johnny Juzang ~9,8
 6-as: Aliou Diarra ~24,7
 Suolas: Sylvain Francisco ~17,4, Mbaye Ndiaye ~13, Nikola Milutinov ~11,1, Isaac Bonga ~10,5
-Out: Kyle Allman, Marcus Carr, Alec Peters
+Out: Alec Peters (jau žaidė), Kyle Allman, Marcus Carr
 Startinis penketas jau optimalus. ✅
 Iš Out į sudėtį – Nikola Milutinov; į Out – Kyle Allman.
 
