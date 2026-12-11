@@ -27,7 +27,7 @@ Startinis penketas jau optimalus. ✅
 - Marcus Carr: nežais
 - Collin Malcolm: nežais – šiuo metu sudėtyje!
 
-**⚔️ Prieš ČiaPoniai:** prognozė ~154,3 : ~179,5
+**⚔️ Prieš ČiaPoniai:** prognozė ~154,3 : ~187,5
 
 ---
 
