@@ -47,6 +47,7 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Killian Hayes.
 
 **🩹 Traumos**
 - Marcus Carr: nežais
+- Collin Malcolm: nežais – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Marcus Carr ~0)
