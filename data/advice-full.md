@@ -2,12 +2,11 @@
 ⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
 - Kevin Punter: nežais – šiuo metu sudėtyje!
-- Marcus Carr: nežais
-- Alec Peters: neaišku
+- Alec Peters: neaišku – šiuo metu sudėtyje!
+- Marcus Carr: nežais – šiuo metu sudėtyje!
 
 ---
 
