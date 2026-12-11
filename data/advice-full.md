@@ -53,7 +53,7 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Killian Hayes.
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Marcus Carr ~0)
 - Kevarrius Hayes (PAR, C) ~15,3 FP vs BAR (vietoj Marcus Carr ~0)
 
-**⚔️ Prieš ČiaPoniai:** prognozė ~155,3 : ~152,6
+**⚔️ Prieš ČiaPoniai:** prognozė ~155,3 : ~160,8
 
 ---
 
