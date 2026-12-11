@@ -101,7 +101,7 @@ Iš Out į sudėtį – Nikola Milutinov; į Out – Kyle Allman.
 **🩹 Traumos**
 - Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
 - Marcus Carr: nežais
-- Alec Peters: nežais
+- Alec Peters: neaišku
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PAN (vietoj Marcus Carr ~0)
