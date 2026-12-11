@@ -35,14 +35,6 @@ Startinis penketas jau optimalus. ✅
 ⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
-
-**📋 Siūloma sudėtis** (prognozė ~123 FP, dabartinė ~123 FP)
-Startas: Chima Moneke (C) ~29,5, Mfiondu Kabengele ~27, Armoni Brooks ~14,5, Nigel Hayes-Davis ~6,5, Cory Joseph ~3
-6-as: Tonye Jekiri ~3,5
-Suolas: Tadas Sedekerskis ~7, Marko Guduric ~6, Andres Feliz ~5,5, Chuma Okeke ~0,5
-Out: Roman Sorkin (jau žaidė), Isaac Bonga (jau žaidė), Kobi Simmons (jau žaidė)
-Startinis penketas jau optimalus. ✅
 
 ---
 
@@ -50,10 +42,9 @@ Startinis penketas jau optimalus. ✅
 ⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-Kapitonas Aliou Diarra jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
-- Marcus Carr: nežais
-- Alec Peters: neaišku
+- Alec Peters: neaišku – šiuo metu sudėtyje!
+- Marcus Carr: nežais – šiuo metu sudėtyje!
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
