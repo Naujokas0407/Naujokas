@@ -100,7 +100,6 @@ Iš Out į sudėtį – Nikola Milutinov; į Out – Kyle Allman.
 6-u žaidėju (b-1) dėk Aliou Diarra vietoj Sylvain Francisco.
 
 **🩹 Traumos**
-- Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
 - Marcus Carr: nežais
 - Alec Peters: neaišku
 
