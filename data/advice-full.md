@@ -16,7 +16,6 @@ Pakeitimai: į startą – Kevin Punter; iš starto – Aliou Diarra.
 6-u žaidėju (b-1) dėk Aliou Diarra vietoj Juan Hernangomez.
 
 **🩹 Traumos**
-- Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
 - Kevin Punter: nežais – šiuo metu sudėtyje!
 - Marcus Carr: nežais
 - Alec Peters: neaišku
