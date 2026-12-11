@@ -19,7 +19,7 @@ Pakeitimai: į startą – Kevin Punter; iš starto – Aliou Diarra.
 - Aliou Diarra: tikėtina žais – šiuo metu sudėtyje!
 - Kevin Punter: nežais – šiuo metu sudėtyje!
 - Marcus Carr: nežais
-- Alec Peters: nežais
+- Alec Peters: neaišku
 
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ PAR (vietoj Kevin Punter ~0)
