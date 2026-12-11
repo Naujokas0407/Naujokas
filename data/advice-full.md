@@ -1,10 +1,10 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
 2. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
-3. Dzanan Musa (DUB, G) – ~14,3 FP vs BES
+3. Juan Hernangomez (PAN, F) – ~10 FP vs OLY
 Dabartinis kapitonas Aliou Diarra – geriausias pasirinkimas. ✅
 
 **📋 Siūloma sudėtis** (prognozė ~124,1 FP, dabartinė ~138,2 FP)
@@ -29,12 +29,12 @@ Pakeitimai: į startą – Kevin Punter; iš starto – Aliou Diarra.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
-1. Dwayne Bacon (DUB, F) – ~21 FP vs BES
-2. Tonye Jekiri (PAR, C) – ~17,4 FP vs BAR
-3. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
+1. Tonye Jekiri (PAR, C) – ~17,4 FP vs BAR
+2. Sylvain Francisco (PAN, G) – ~17,4 FP vs OLY
+3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~155,3 FP, dabartinė ~147,8 FP, **+7,5**)
@@ -59,12 +59,12 @@ Iš Out į sudėtį – Tonye Jekiri; į Out – Killian Hayes.
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
-1. Mfiondu Kabengele (DUB, C) – ~24,8 FP vs BES
-2. Tonye Jekiri (PAR, C) – ~17,4 FP vs BAR
-3. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
+1. Tonye Jekiri (PAR, C) – ~17,4 FP vs BAR
+2. Nigel Hayes-Davis (PAN, F) – ~15,6 FP vs OLY
+3. Roman Sorkin (TEL, C) – ~11,3 FP @ VIR
 Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~151,4 FP, dabartinė ~151,4 FP)
@@ -82,7 +82,7 @@ Startinis penketas jau optimalus. ✅
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 16 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 18:00, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, penktadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP vs TEL
