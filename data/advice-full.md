@@ -32,27 +32,23 @@ Pirmos rungtynės: 19:00, antradienis
 1. TJ Shorts II (VBC, G) – ~26,5 FP vs DUB
 2. Dwayne Bacon (DUB, F) – ~21,4 FP @ VBC
 3. Daniel Oturu (HTA, C) – ~19,8 FP @ FBT
-Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~173,1 FP, dabartinė ~152,9 FP, **+20,3**)
+**📋 Siūloma sudėtis** (prognozė ~183,1 FP, dabartinė ~167,2 FP, **+16**)
 Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~21,4, Daniel Oturu ~19,8, Sylvain Francisco ~17,8, Nigel Hayes-Davis ~15
 6-as: Bruno Fernando ~16,5
-Suolas: Tonye Jekiri ~16,3, Tadas Sedekerskis ~14,8, Marcus Carr ~14,2, Carsen Edwards ~14,2
-Out: Mbaye Ndiaye, Killian Hayes, Collin Malcolm
-Startinis penketas jau optimalus. ✅
-Iš Out į sudėtį – Tonye Jekiri, Marcus Carr; į Out – Collin Malcolm, Killian Hayes.
-6-u žaidėju (b-1) dėk Bruno Fernando vietoj Collin Malcolm.
+Suolas: Tonye Jekiri ~16,3, Tadas Sedekerskis ~14,8, Marcus Carr ~14,2, Carsen Edwards ~14,2, Mbaye Ndiaye ~13,5, Killian Hayes ~6,5, Collin Malcolm ~0
+Pakeitimai: į startą – Dwayne Bacon; iš starto – Tadas Sedekerskis, Carsen Edwards, Collin Malcolm, Mbaye Ndiaye.
 
 **🩹 Traumos**
-- Marcus Carr: neaišku
 - Collin Malcolm: nežais – šiuo metu sudėtyje!
+- Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PRS (vietoj Collin Malcolm ~0)
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Collin Malcolm ~0)
 - Mike James (IST, G) ~16,3 FP vs PAR (vietoj Collin Malcolm ~0)
 
-**⚔️ Prieš Atletas:** prognozė ~173,1 : ~163,8
+**⚔️ Prieš Atletas:** prognozė ~183,1 : ~163,8
 
 ---
 
