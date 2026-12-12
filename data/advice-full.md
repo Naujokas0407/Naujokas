@@ -6,22 +6,23 @@ Pirmos rungtynės: 19:00, antradienis
 2. Jonas Valančiūnas (ZAL, C) – ~23,8 FP @ TEL
 3. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
 
-**📋 Siūloma sudėtis** (prognozė ~173,9 FP, dabartinė ~148,5 FP, **+25,4**)
+**📋 Siūloma sudėtis** (prognozė ~168,9 FP, dabartinė ~138,5 FP, **+30,4**)
 Startas: Aliou Diarra (C) ~24,6, Chima Moneke ~18,3, Andres Feliz ~17,8, Nigel Hayes-Davis ~15, Dzanan Musa ~14,3
 6-as: Jonas Valančiūnas ~23,8
-Suolas: Neal Sako ~15,8, Marcus Carr ~14,2, Alec Peters ~11,2, Chuma Okeke ~10,5, Marko Guduric ~10, Juan Hernangomez ~9,6, Kevin Punter ~0
+Suolas: Neal Sako ~15,8, Marcus Carr ~14,2, Alec Peters ~11,2, Chuma Okeke ~10,5, Juan Hernangomez ~9,6, Marko Guduric ~0, Kevin Punter ~0
 Pakeitimai: į startą – Chima Moneke, Aliou Diarra; iš starto – Juan Hernangomez, Marko Guduric, Kevin Punter, Alec Peters, Neal Sako.
 6-u žaidėju (b-1) dėk Jonas Valančiūnas vietoj Chima Moneke.
 
 **🩹 Traumos**
+- Marko Guduric: nežais – šiuo metu sudėtyje!
 - Kevin Punter: nežais – šiuo metu sudėtyje!
 - Alec Peters: neaišku – šiuo metu sudėtyje!
 - Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Kevin Punter ~0)
-- Mike James (IST, G) ~16,3 FP vs PAR (vietoj Kevin Punter ~0)
-- Kevarrius Hayes (PAR, C) ~16 FP @ IST (vietoj Kevin Punter ~0)
+- Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Marko Guduric ~0)
+- Mike James (IST, G) ~16,3 FP vs PAR (vietoj Marko Guduric ~0)
+- Kevarrius Hayes (PAR, C) ~16 FP @ IST (vietoj Marko Guduric ~0)
 
 ---
 
@@ -48,7 +49,7 @@ Pakeitimai: į startą – Dwayne Bacon; iš starto – Tadas Sedekerskis, Carse
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Collin Malcolm ~0)
 - Mike James (IST, G) ~16,3 FP vs PAR (vietoj Collin Malcolm ~0)
 
-**⚔️ Prieš Atletas:** prognozė ~183,1 : ~163,8
+**⚔️ Prieš Atletas:** prognozė ~183,1 : ~153,8
 
 ---
 
@@ -60,17 +61,20 @@ Pirmos rungtynės: 19:00, antradienis
 2. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
 3. Andres Feliz (RMB, G) – ~17,8 FP vs BAY
 
-**📋 Siūloma sudėtis** (prognozė ~171,3 FP, dabartinė ~162,1 FP, **+9,2**)
+**📋 Siūloma sudėtis** (prognozė ~166,3 FP, dabartinė ~152,1 FP, **+14,2**)
 Startas: Mfiondu Kabengele (C) ~25, Chima Moneke ~18,3, Andres Feliz ~17,8, Nigel Hayes-Davis ~15, Armoni Brooks ~14,5
 6-as: Tonye Jekiri ~16,3
-Suolas: Tadas Sedekerskis ~14,8, Isaac Bonga ~12, Roman Sorkin ~11,1, Kobi Simmons ~10,8, Chuma Okeke ~10,5, Marko Guduric ~10, Cory Joseph ~10
+Suolas: Tadas Sedekerskis ~14,8, Isaac Bonga ~12, Roman Sorkin ~11,1, Kobi Simmons ~10,8, Chuma Okeke ~10,5, Cory Joseph ~10, Marko Guduric ~0
 Pakeitimai: į startą – Chima Moneke; iš starto – Marko Guduric, Isaac Bonga, Tadas Sedekerskis, Roman Sorkin.
 6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Chima Moneke.
 
+**🩹 Traumos**
+- Marko Guduric: nežais – šiuo metu sudėtyje!
+
 **🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP @ PRS (vietoj Cory Joseph ~10)
-- Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Cory Joseph ~10)
-- Kenneth Faried (KBA, C) ~17,7 FP vs BAR (vietoj Cory Joseph ~10)
+- Jean Montero (OLY, G) ~23,6 FP @ PRS (vietoj Marko Guduric ~0)
+- Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Marko Guduric ~0)
+- Kenneth Faried (KBA, C) ~17,7 FP vs BAR (vietoj Marko Guduric ~0)
 
 ---
 
