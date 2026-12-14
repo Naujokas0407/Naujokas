@@ -17,7 +17,6 @@ Pakeitimai: į startą – Chima Moneke, Aliou Diarra; iš starto – Juan Herna
 - Marko Guduric: nežais – šiuo metu sudėtyje!
 - Kevin Punter: nežais – šiuo metu sudėtyje!
 - Alec Peters: neaišku – šiuo metu sudėtyje!
-- Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Marko Guduric ~0)
@@ -42,7 +41,6 @@ Pakeitimai: į startą – Dwayne Bacon; iš starto – Tadas Sedekerskis, Carse
 
 **🩹 Traumos**
 - Collin Malcolm: nežais – šiuo metu sudėtyje!
-- Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PRS (vietoj Collin Malcolm ~0)
