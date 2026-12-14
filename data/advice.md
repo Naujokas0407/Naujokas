@@ -93,7 +93,6 @@ Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Nikola Milutinov, Isaac 
 
 **🩹 Traumos**
 - Alec Peters: neaišku – šiuo metu sudėtyje!
-- Marcus Carr: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PRS (vietoj Kyle Allman ~9,6)
