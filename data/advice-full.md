@@ -1,10 +1,10 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 17 turas
-Pirmos rungtynės: 19:00, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:15, antradienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,6 FP vs ASV
-2. Jonas Valančiūnas (ZAL, C) – ~23,8 FP @ TEL
-3. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
+2. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
+3. Andres Feliz (RMB, G) – ~17,8 FP vs BAY
 
 **📋 Siūloma sudėtis** (prognozė ~163 FP, dabartinė ~136,9 FP, **+26,1**)
 Startas: Aliou Diarra (C) ~24,6, Chima Moneke ~18,3, Andres Feliz ~17,8, Nigel Hayes-Davis ~15, Dzanan Musa ~14,3
@@ -26,19 +26,19 @@ Pakeitimai: į startą – Aliou Diarra; iš starto – Kevin Punter, Alec Peter
 ---
 
 ## HLA 2 Divizionas – Naujokas · 17 turas
-Pirmos rungtynės: 19:00, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:15, antradienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,5 FP vs DUB
 2. Dwayne Bacon (DUB, F) – ~21,4 FP @ VBC
 3. Daniel Oturu (HTA, C) – ~19,8 FP @ FBT
 
-**📋 Siūloma sudėtis** (prognozė ~187,5 FP, dabartinė ~170,8 FP, **+16,7**)
-Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~21,4, Daniel Oturu ~19,8, Sylvain Francisco ~17,8, Nigel Hayes-Davis ~15
-6-as: Bruno Fernando ~16,5
-Suolas: Tonye Jekiri ~16,3, Jordan Loyd ~15,2, Tadas Sedekerskis ~14,8, Marcus Carr ~14,2, Carsen Edwards ~14,2, Mbaye Ndiaye ~13,5, Collin Malcolm ~0
-Pakeitimai: į startą – Dwayne Bacon; iš starto – Tadas Sedekerskis, Jordan Loyd, Carsen Edwards, Collin Malcolm.
-6-u žaidėju (b-1) dėk Bruno Fernando vietoj Mbaye Ndiaye.
+**📋 Siūloma sudėtis** (prognozė ~186,3 FP, dabartinė ~170,8 FP, **+15,5**)
+Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~21,4, Daniel Oturu ~19,8, Nigel Hayes-Davis ~15, Carsen Edwards ~14,2
+6-as: Sylvain Francisco ~17,8
+Suolas: Bruno Fernando ~16,5, Tonye Jekiri ~16,3, Jordan Loyd ~15,2, Tadas Sedekerskis ~14,8, Marcus Carr ~14,2, Mbaye Ndiaye ~13,5, Collin Malcolm ~0
+Pakeitimai: į startą – Dwayne Bacon; iš starto – Sylvain Francisco, Tadas Sedekerskis, Jordan Loyd, Collin Malcolm.
+6-u žaidėju (b-1) dėk Sylvain Francisco vietoj Mbaye Ndiaye.
 
 **🩹 Traumos**
 - Collin Malcolm: nežais – šiuo metu sudėtyje!
@@ -48,12 +48,12 @@ Pakeitimai: į startą – Dwayne Bacon; iš starto – Tadas Sedekerskis, Jorda
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Collin Malcolm ~0)
 - Mike James (IST, G) ~16,3 FP vs PAR (vietoj Collin Malcolm ~0)
 
-**⚔️ Prieš Atletas:** prognozė ~187,5 : ~153,8
+**⚔️ Prieš Atletas:** prognozė ~186,3 : ~153,8
 
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 17 turas
-Pirmos rungtynės: 19:00, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:15, antradienis
 
 **👑 Kapitonas**
 1. Mfiondu Kabengele (DUB, C) – ~25 FP @ VBC
@@ -78,7 +78,7 @@ Startinis penketas jau optimalus. ✅
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 17 turas
-Pirmos rungtynės: 19:00, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:15, antradienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,5 FP vs DUB
