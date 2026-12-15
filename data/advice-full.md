@@ -29,9 +29,9 @@ Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 3. Tadas Sedekerskis (KBA, F) – ~14,8 FP vs BAR
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~151,2 FP, dabartinė ~151,2 FP)
+**📋 Siūloma sudėtis** (prognozė ~154,5 FP, dabartinė ~154,5 FP)
 Startas: TJ Shorts II (C) ~26, Daniel Oturu ~21,5, Mbaye Ndiaye ~13,5, Carsen Edwards ~6, Dwayne Bacon ~4
-6-as: Marcus Carr ~14,2
+6-as: Marcus Carr ~17,5
 Suolas: Bruno Fernando ~32,5, Sylvain Francisco ~17,8, Nigel Hayes-Davis ~15, Tadas Sedekerskis ~14,8
 Out: Tonye Jekiri (jau žaidė), Collin Malcolm (jau žaidė), Jordan Loyd (jau žaidė)
 Startinis penketas jau optimalus. ✅
@@ -42,7 +42,7 @@ Startinis penketas jau optimalus. ✅
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Tadas Sedekerskis ~14,8)
 
-**⚔️ Prieš Atletas:** prognozė ~151,2 : ~135,9
+**⚔️ Prieš Atletas:** prognozė ~154,5 : ~155,2
 
 ---
 
