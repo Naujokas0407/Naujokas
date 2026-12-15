@@ -16,7 +16,7 @@ Pakeitimai: į startą – Chima Moneke, Aliou Diarra; iš starto – Juan Herna
 **🩹 Traumos**
 - Marko Guduric: nežais – šiuo metu sudėtyje!
 - Kevin Punter: nežais – šiuo metu sudėtyje!
-- Alec Peters: abejotinas – šiuo metu sudėtyje!
+- Alec Peters: paaiškės prieš rungtynes – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Marko Guduric ~0)
@@ -92,7 +92,7 @@ Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Nikola Milutinov, Isaac 
 6-u žaidėju (b-1) dėk Aliou Diarra vietoj Mbaye Ndiaye.
 
 **🩹 Traumos**
-- Alec Peters: abejotinas – šiuo metu sudėtyje!
+- Alec Peters: paaiškės prieš rungtynes – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP @ PRS (vietoj Kyle Allman ~9,6)
