@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, antradienis
 
 **👑 Kapitonas**
 1. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
@@ -15,19 +15,19 @@ Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
 **🛒 Laisvoji rinka**
 - Scottie Wilbekin (BES, G) ~15,8 FP vs MIL (vietoj Kevin Punter ~0)
-- Neal Sako (VBC, C) ~15,8 FP vs DUB (vietoj Kevin Punter ~0)
 - Tyler Dorsey (OLY, G) ~14,6 FP @ PRS (vietoj Kevin Punter ~0)
+- Devon Hall (MIL, G) ~14,6 FP @ BES (vietoj Kevin Punter ~0)
 
 ---
 
 ## HLA 2 Divizionas – Naujokas · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, antradienis
 
 **👑 Kapitonas**
-1. TJ Shorts II (VBC, G) – ~26,5 FP vs DUB
-2. Dwayne Bacon (DUB, F) – ~21,4 FP @ VBC
-3. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
-Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
+1. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
+2. Nigel Hayes-Davis (PAN, F) – ~15 FP vs CZV
+3. Tadas Sedekerskis (KBA, F) – ~14,8 FP vs BAR
+Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~160,6 FP, dabartinė ~159,9 FP)
 Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~21,4, Daniel Oturu ~19,8, Nigel Hayes-Davis ~15, Carsen Edwards ~6
@@ -48,22 +48,13 @@ Pakeitimai: į startą – Nigel Hayes-Davis; iš starto – Mbaye Ndiaye.
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, antradienis
 
 **👑 Kapitonas**
-1. Mfiondu Kabengele (DUB, C) – ~25 FP @ VBC
-2. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
-3. Andres Feliz (RMB, G) – ~17,8 FP vs BAY
-Dabartinis kapitonas Mfiondu Kabengele – geriausias pasirinkimas. ✅
-
-**📋 Siūloma sudėtis** (prognozė ~151,3 FP, dabartinė ~149,4 FP, **+1,9**)
-Startas: Chima Moneke (C) ~18,3, Andres Feliz ~17,8, Tonye Jekiri ~16,3, Nigel Hayes-Davis ~15, Armoni Brooks ~14,5
-6-as: Mfiondu Kabengele ~25
-Suolas: Tadas Sedekerskis ~14,8, Tyson Carter ~13,8, Ethan Thompson ~12, Isaac Bonga ~12
-Out: Kobi Simmons, Gabriele Procida, Josh Nebo
-Pakeitimai: į startą – Chima Moneke, Nigel Hayes-Davis; iš starto – Mfiondu Kabengele, Gabriele Procida.
-Iš Out į sudėtį – Tadas Sedekerskis, Tyson Carter; į Out – Kobi Simmons, Gabriele Procida.
-6-u žaidėju (b-1) dėk Mfiondu Kabengele vietoj Nigel Hayes-Davis.
+1. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
+2. Andres Feliz (RMB, G) – ~17,8 FP vs BAY
+3. Nigel Hayes-Davis (PAN, F) – ~15 FP vs CZV
+Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
 - Josh Nebo: nežais
@@ -76,13 +67,13 @@ Iš Out į sudėtį – Tadas Sedekerskis, Tyson Carter; į Out – Kobi Simmons
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, antradienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, antradienis
 
 **👑 Kapitonas**
-1. TJ Shorts II (VBC, G) – ~26,5 FP vs DUB
-2. Theo Maledon (RMB, G) – ~24,5 FP vs BAY
-3. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
-Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
+1. Theo Maledon (RMB, G) – ~24,5 FP vs BAY
+2. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
+3. Mbaye Ndiaye (OLY, F) – ~13,5 FP @ PRS
+Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
 - Braxton Key: nežais
