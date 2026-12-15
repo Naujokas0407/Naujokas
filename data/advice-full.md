@@ -56,6 +56,7 @@ Startinis penketas jau optimalus. ✅
 Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
+- Gabriele Procida: nežais – šiuo metu sudėtyje!
 - Josh Nebo: nežais
 
 **🛒 Laisvoji rinka**
