@@ -1,10 +1,7 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, trečiadienis
 
 **👑 Kapitonas**
-1. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
-2. Nigel Hayes-Davis (PAN, F) – ~15 FP vs CZV
-3. Tyson Carter (CZV, G) – ~13,8 FP @ PAN
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
@@ -20,12 +17,10 @@ Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, trečiadienis
 
 **👑 Kapitonas**
-1. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
-2. Nigel Hayes-Davis (PAN, F) – ~15 FP vs CZV
-3. Tadas Sedekerskis (KBA, F) – ~14,8 FP vs BAR
+1. Tadas Sedekerskis (KBA, F) – ~14,8 FP vs BAR
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~171,4 FP, dabartinė ~171,4 FP)
@@ -46,22 +41,19 @@ Startinis penketas jau optimalus. ✅
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, trečiadienis
 
 **👑 Kapitonas**
-1. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
-2. Nigel Hayes-Davis (PAN, F) – ~15 FP vs CZV
-3. Tadas Sedekerskis (KBA, F) – ~14,8 FP vs BAR
+1. Tadas Sedekerskis (KBA, F) – ~14,8 FP vs BAR
+2. Kobi Simmons (KBA, G) – ~10,8 FP vs BAR
 Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~116,8 FP, dabartinė ~111 FP, **+5,7**)
-Startas: Mfiondu Kabengele (C) ~18,5, Chima Moneke ~18,3, Nigel Hayes-Davis ~15, Tyson Carter ~13,8, Andres Feliz ~12
-6-as: Tadas Sedekerskis ~14,8
+**📋 Siūloma sudėtis** (prognozė ~111 FP, dabartinė ~111 FP)
+Startas: Mfiondu Kabengele (C) ~18,5, Chima Moneke ~18,3, Nigel Hayes-Davis ~15, Andres Feliz ~12, Kobi Simmons ~10,8
+6-as: Isaac Bonga ~12
 Suolas: Gabriele Procida ~9,5, Armoni Brooks ~5,5, Tonye Jekiri ~-1, Ethan Thompson ~-2
-Out: Isaac Bonga, Kobi Simmons, Josh Nebo
-Pakeitimai: į startą – Tyson Carter; iš starto – Kobi Simmons.
-Iš Out į sudėtį – Tadas Sedekerskis, Tyson Carter; į Out – Isaac Bonga, Kobi Simmons.
-6-u žaidėju (b-1) dėk Tadas Sedekerskis vietoj Isaac Bonga.
+Out: Tyson Carter (jau žaidė), Tadas Sedekerskis, Josh Nebo
+Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
 - Gabriele Procida: neaišku – šiuo metu sudėtyje!
@@ -75,17 +67,12 @@ Iš Out į sudėtį – Tadas Sedekerskis, Tyson Carter; į Out – Isaac Bonga,
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:30, trečiadienis
 
 **👑 Kapitonas**
-1. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
-2. Isaac Bonga (PAN, F) – ~12 FP vs CZV
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
 - Braxton Key: nežais
-
-**🛒 Laisvoji rinka**
-- Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Isaac Bonga ~12)
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
