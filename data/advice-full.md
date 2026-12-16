@@ -8,7 +8,6 @@
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
-- Alec Peters: paaiškės prieš rungtynes – šiuo metu sudėtyje!
 - Braxton Key: nežais
 - Kevin Punter: nežais
 - Josh Nebo: nežais
@@ -86,7 +85,6 @@ Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
 - Braxton Key: nežais
-- Alec Peters: paaiškės prieš rungtynes – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Alec Peters ~11,2)
