@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:00, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
 
 **👑 Kapitonas**
 1. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
@@ -13,14 +13,14 @@ Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 - Josh Nebo: nežais
 
 **🛒 Laisvoji rinka**
-- Scottie Wilbekin (BES, G) ~15,8 FP vs MIL (vietoj Kevin Punter ~0)
-- Devon Hall (MIL, G) ~14,6 FP @ BES (vietoj Kevin Punter ~0)
 - Umoja Gibson (BAR, G) ~13,2 FP @ KBA (vietoj Kevin Punter ~0)
+- Marcio Santos (KBA, C) ~12,2 FP vs BAR (vietoj Kevin Punter ~0)
+- Aleksander Balcerowski (BAR, C) ~12,1 FP @ KBA (vietoj Kevin Punter ~0)
 
 ---
 
 ## HLA 2 Divizionas – Naujokas · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:00, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
 
 **👑 Kapitonas**
 1. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
@@ -41,12 +41,12 @@ Startinis penketas jau optimalus. ✅
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Tadas Sedekerskis ~14,8)
 
-**⚔️ Prieš Atletas:** prognozė ~171,4 : ~155,4
+**⚔️ Prieš Atletas:** prognozė ~171,4 : ~163,2
 
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:00, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
 
 **👑 Kapitonas**
 1. Chima Moneke (CZV, F) – ~18,3 FP @ PAN
@@ -70,23 +70,22 @@ Iš Out į sudėtį – Tadas Sedekerskis, Tyson Carter; į Out – Isaac Bonga,
 **🛒 Laisvoji rinka**
 - Kenneth Faried (KBA, C) ~17,7 FP vs BAR (vietoj Josh Nebo ~0)
 - Umoja Gibson (BAR, G) ~13,2 FP @ KBA (vietoj Josh Nebo ~0)
-- Devon Dotson (BES, G) ~12,5 FP vs MIL (vietoj Josh Nebo ~0)
+- Marcio Santos (KBA, C) ~12,2 FP vs BAR (vietoj Josh Nebo ~0)
 
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 17 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:00, trečiadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:15, trečiadienis
 
 **👑 Kapitonas**
 1. Sylvain Francisco (PAN, G) – ~17,8 FP vs CZV
 2. Isaac Bonga (PAN, F) – ~12 FP vs CZV
-3. Alec Peters (MIL, F) – ~11,2 FP @ BES
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
 - Braxton Key: nežais
 
 **🛒 Laisvoji rinka**
-- Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Alec Peters ~11,2)
+- Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Isaac Bonga ~12)
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
