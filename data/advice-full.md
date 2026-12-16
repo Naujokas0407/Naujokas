@@ -55,6 +55,15 @@ Startinis penketas jau optimalus. ✅
 3. Tadas Sedekerskis (KBA, F) – ~14,8 FP vs BAR
 Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
+**📋 Siūloma sudėtis** (prognozė ~116,8 FP, dabartinė ~111 FP, **+5,7**)
+Startas: Mfiondu Kabengele (C) ~18,5, Chima Moneke ~18,3, Nigel Hayes-Davis ~15, Tyson Carter ~13,8, Andres Feliz ~12
+6-as: Tadas Sedekerskis ~14,8
+Suolas: Gabriele Procida ~9,5, Armoni Brooks ~5,5, Tonye Jekiri ~-1, Ethan Thompson ~-2
+Out: Isaac Bonga, Kobi Simmons, Josh Nebo
+Pakeitimai: į startą – Tyson Carter; iš starto – Kobi Simmons.
+Iš Out į sudėtį – Tadas Sedekerskis, Tyson Carter; į Out – Isaac Bonga, Kobi Simmons.
+6-u žaidėju (b-1) dėk Tadas Sedekerskis vietoj Isaac Bonga.
+
 **🩹 Traumos**
 - Gabriele Procida: nežais – šiuo metu sudėtyje!
 - Josh Nebo: nežais
