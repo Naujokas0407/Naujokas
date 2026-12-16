@@ -14,19 +14,11 @@
 ⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
-
-**📋 Siūloma sudėtis** (prognozė ~171,3 FP, dabartinė ~171,3 FP)
-Startas: TJ Shorts II (C) ~26, Daniel Oturu ~21,5, Mbaye Ndiaye ~19, Sylvain Francisco ~17,5, Nigel Hayes-Davis ~17
-6-as: Marcus Carr ~17,5
-Suolas: Bruno Fernando ~32,5, Tadas Sedekerskis ~11, Carsen Edwards ~6, Dwayne Bacon ~4
-Out: Tonye Jekiri (jau žaidė), Collin Malcolm (jau žaidė), Jordan Loyd (jau žaidė)
-Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
-- Collin Malcolm: nežais
+- Collin Malcolm: nežais – šiuo metu sudėtyje!
 
-**⚔️ Prieš Atletas:** prognozė ~171,3 : ~146,1
+**⚔️ Prieš Atletas:** prognozė ~175,3 : ~146,1
 
 ---
 
