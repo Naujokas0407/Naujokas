@@ -2,12 +2,11 @@
 ⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
 **🩹 Traumos**
-- Braxton Key: nežais
-- Kevin Punter: nežais
-- Josh Nebo: nežais
+- Kevin Punter: nežais – šiuo metu sudėtyje!
+- Josh Nebo: nežais – šiuo metu sudėtyje!
+- Braxton Key: nežais – šiuo metu sudėtyje!
 
 ---
 
