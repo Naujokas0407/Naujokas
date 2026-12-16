@@ -35,18 +35,10 @@ Startinis penketas jau optimalus. ✅
 ⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems.
 
 **👑 Kapitonas**
-Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
-
-**📋 Siūloma sudėtis** (prognozė ~116 FP, dabartinė ~116 FP)
-Startas: Kobi Simmons ~28,5, Mfiondu Kabengele (C) ~18,5, Nigel Hayes-Davis ~17, Chima Moneke ~16, Andres Feliz ~12
-6-as: Isaac Bonga ~-0,5
-Suolas: Gabriele Procida ~9,5, Armoni Brooks ~5,5, Tonye Jekiri ~-1, Ethan Thompson ~-2
-Out: Tadas Sedekerskis (jau žaidė), Tyson Carter (jau žaidė), Josh Nebo (jau žaidė)
-Startinis penketas jau optimalus. ✅
 
 **🩹 Traumos**
+- Josh Nebo: nežais – šiuo metu sudėtyje!
 - Gabriele Procida: neaišku – šiuo metu sudėtyje!
-- Josh Nebo: nežais
 
 ---
 
