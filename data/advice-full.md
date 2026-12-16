@@ -42,7 +42,7 @@ Startinis penketas jau optimalus. ✅
 **🛒 Laisvoji rinka**
 - Josh Nebo (BAR, C) ~17,9 FP @ KBA (vietoj Tadas Sedekerskis ~14,8)
 
-**⚔️ Prieš Atletas:** prognozė ~171,4 : ~156,2
+**⚔️ Prieš Atletas:** prognozė ~171,4 : ~163,2
 
 ---
 
