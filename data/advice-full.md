@@ -65,7 +65,7 @@ Iš Out į sudėtį – Tadas Sedekerskis, Tyson Carter; į Out – Isaac Bonga,
 6-u žaidėju (b-1) dėk Tadas Sedekerskis vietoj Isaac Bonga.
 
 **🩹 Traumos**
-- Gabriele Procida: nežais – šiuo metu sudėtyje!
+- Gabriele Procida: neaišku – šiuo metu sudėtyje!
 - Josh Nebo: nežais
 
 **🛒 Laisvoji rinka**
