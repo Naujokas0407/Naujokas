@@ -19,9 +19,9 @@ Pakeitimai: į startą – Aliou Diarra; iš starto – Dzanan Musa, Nigel Hayes
 - Braxton Key: nežais – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Collin Malcolm (IST, F) ~16,8 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
 - Mike James (IST, G) ~16,3 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
-- Scottie Wilbekin (BES, G) ~16,2 FP @ CZV (vietoj Nigel Hayes-Davis ~0)
+- Kevarrius Hayes (PAR, C) ~16 FP @ OLY (vietoj Nigel Hayes-Davis ~0)
+- Lonnie Walker IV (BES, G) ~15,6 FP @ CZV (vietoj Nigel Hayes-Davis ~0)
 
 ---
 
@@ -33,12 +33,11 @@ Pirmos rungtynės: 20:00, ketvirtadienis
 2. Dwayne Bacon (DUB, F) – ~20,4 FP @ ASV
 3. Daniel Oturu (HTA, C) – ~19,9 FP vs ZAL
 
-**📋 Siūloma sudėtis** (prognozė ~178,9 FP, dabartinė ~154,7 FP, **+24,2**)
+**📋 Siūloma sudėtis** (prognozė ~179,1 FP, dabartinė ~156,9 FP, **+22,2**)
 Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~20,4, Daniel Oturu ~19,9, Sylvain Francisco ~17,8, Tadas Sedekerskis ~14,3
 6-as: Bruno Fernando ~17,7
-Suolas: Jordan Loyd ~15,1, Tonye Jekiri ~14,9, Marcus Carr ~14,4, Mbaye Ndiaye ~13,8, Carsen Edwards ~13,7, Nigel Hayes-Davis ~0, Collin Malcolm ~0
-Pakeitimai: į startą – Dwayne Bacon; iš starto – Nigel Hayes-Davis, Jordan Loyd, Carsen Edwards, Collin Malcolm.
-6-u žaidėju (b-1) dėk Bruno Fernando vietoj Mbaye Ndiaye.
+Suolas: Jordan Loyd ~15,1, Tonye Jekiri ~14,9, Marcus Carr ~14,4, Tyson Carter ~14, Mbaye Ndiaye ~13,8, Nigel Hayes-Davis ~0, Collin Malcolm ~0
+Pakeitimai: į startą – Dwayne Bacon; iš starto – Nigel Hayes-Davis, Jordan Loyd, Collin Malcolm, Mbaye Ndiaye.
 
 **🩹 Traumos**
 - Sylvain Francisco: abejotinas – šiuo metu sudėtyje!
@@ -50,7 +49,7 @@ Pakeitimai: į startą – Dwayne Bacon; iš starto – Nigel Hayes-Davis, Jorda
 - Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Nigel Hayes-Davis ~0)
 - Mike James (IST, G) ~16,3 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~178,9 : ~179,3
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~179,1 : ~179,6
 
 ---
 
@@ -62,17 +61,16 @@ Pirmos rungtynės: 20:00, ketvirtadienis
 2. Chima Moneke (CZV, F) – ~18,2 FP vs BES
 3. Andres Feliz (RMB, G) – ~17,4 FP vs VBC
 
-**📋 Siūloma sudėtis** (prognozė ~156,8 FP, dabartinė ~135 FP, **+21,8**)
+**📋 Siūloma sudėtis** (prognozė ~158,2 FP, dabartinė ~138,2 FP, **+20**)
 Startas: Mfiondu Kabengele (C) ~24,6, Chima Moneke ~18,2, Andres Feliz ~17,4, Tadas Sedekerskis ~14,3, Tyson Carter ~14
 6-as: Tonye Jekiri ~14,9
-Suolas: Armoni Brooks ~14, Kobi Simmons ~11,9, Isaac Bonga ~11,2, Ethan Thompson ~11, Gabriele Procida ~9,5, Nigel Hayes-Davis ~0, Josh Nebo ~0
-Pakeitimai: į startą – Tyson Carter; iš starto – Isaac Bonga, Nigel Hayes-Davis, Armoni Brooks, Josh Nebo.
-6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Gabriele Procida.
+Suolas: Armoni Brooks ~14, Codi Miller-McIntyre ~12,9, Kobi Simmons ~11,9, Isaac Bonga ~11,2, Kessler Edwards ~10,5, Nigel Hayes-Davis ~0, Josh Nebo ~0
+Pakeitimai: į startą – Chima Moneke, Tyson Carter; iš starto – Isaac Bonga, Nigel Hayes-Davis, Codi Miller-McIntyre, Armoni Brooks, Josh Nebo.
+6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Chima Moneke.
 
 **🩹 Traumos**
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
 - Josh Nebo: nežais – šiuo metu sudėtyje!
-- Gabriele Procida: neaišku – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Nigel Hayes-Davis ~0)
@@ -103,6 +101,6 @@ Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Nikola Milutinov, Isaac 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Braxton Key ~0)
 - Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Braxton Key ~0)
-- Vasilije Micic (HTA, G) ~16,8 FP vs ZAL (vietoj Braxton Key ~0)
+- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Braxton Key ~0)
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
