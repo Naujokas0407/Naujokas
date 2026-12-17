@@ -88,20 +88,17 @@ Pirmos rungtynės: 20:00, ketvirtadienis
 1. TJ Shorts II (VBC, G) – ~26,5 FP @ RMB
 2. Theo Maledon (RMB, G) – ~25,7 FP vs VBC
 3. Aliou Diarra (VIR, C) – ~24,7 FP @ BAR
-Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~180,6 FP, dabartinė ~178,6 FP, **+2,1**)
+**📋 Siūloma sudėtis** (prognozė ~190,9 FP, dabartinė ~177,8 FP, **+13**)
 Startas: TJ Shorts II (C) ~26,5, Theo Maledon ~25,7, Daniel Oturu ~19,9, Nikola Mirotic ~16, Mbaye Ndiaye ~13,8
 6-as: Aliou Diarra ~24,7
-Suolas: Sylvain Francisco ~17,8, Marcus Carr ~14,4, Nikola Milutinov ~12, Isaac Bonga ~11,2
-Out: Alec Peters, Kyle Allman, Braxton Key
-Pakeitimai: į startą – Nikola Mirotic; iš starto – Aliou Diarra.
-Iš Out į sudėtį – Nikola Milutinov, Marcus Carr; į Out – Kyle Allman, Alec Peters.
-6-u žaidėju (b-1) dėk Aliou Diarra vietoj Sylvain Francisco.
+Suolas: Sylvain Francisco ~17,8, Marcus Carr ~14,4, Nikola Milutinov ~12, Isaac Bonga ~11,2, Alec Peters ~10,7, Kyle Allman ~9,8, Braxton Key ~0
+Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Nikola Milutinov, Isaac Bonga, Sylvain Francisco, Alec Peters.
+6-u žaidėju (b-1) dėk Aliou Diarra vietoj Mbaye Ndiaye.
 
 **🩹 Traumos**
-- Braxton Key: nežais
 - Sylvain Francisco: abejotinas – šiuo metu sudėtyje!
+- Braxton Key: nežais – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Braxton Key ~0)
