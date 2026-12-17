@@ -32,22 +32,24 @@ Pirmos rungtynės: 20:00, ketvirtadienis
 2. Dwayne Bacon (DUB, F) – ~20,4 FP @ ASV
 3. Daniel Oturu (HTA, C) – ~19,9 FP vs ZAL
 
-**📋 Siūloma sudėtis** (prognozė ~186,9 FP, dabartinė ~169,8 FP, **+17**)
-Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~20,4, Daniel Oturu ~19,9, Sylvain Francisco ~17,8, Nigel Hayes-Davis ~15,1
+**📋 Siūloma sudėtis** (prognozė ~178,9 FP, dabartinė ~154,7 FP, **+24,2**)
+Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~20,4, Daniel Oturu ~19,9, Sylvain Francisco ~17,8, Tadas Sedekerskis ~14,3
 6-as: Bruno Fernando ~17,7
-Suolas: Jordan Loyd ~15,1, Tonye Jekiri ~14,9, Marcus Carr ~14,4, Tadas Sedekerskis ~14,3, Mbaye Ndiaye ~13,8, Carsen Edwards ~13,7, Collin Malcolm ~0
-Pakeitimai: į startą – Dwayne Bacon; iš starto – Tadas Sedekerskis, Jordan Loyd, Carsen Edwards, Collin Malcolm.
+Suolas: Jordan Loyd ~15,1, Tonye Jekiri ~14,9, Marcus Carr ~14,4, Mbaye Ndiaye ~13,8, Carsen Edwards ~13,7, Nigel Hayes-Davis ~0, Collin Malcolm ~0
+Pakeitimai: į startą – Dwayne Bacon; iš starto – Nigel Hayes-Davis, Jordan Loyd, Carsen Edwards, Collin Malcolm.
 6-u žaidėju (b-1) dėk Bruno Fernando vietoj Mbaye Ndiaye.
 
 **🩹 Traumos**
+- Sylvain Francisco: abejotinas – šiuo metu sudėtyje!
+- Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
 - Collin Malcolm: nežais – šiuo metu sudėtyje!
 
 **🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Collin Malcolm ~0)
-- Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Collin Malcolm ~0)
-- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Collin Malcolm ~0)
+- Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Nigel Hayes-Davis ~0)
+- Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Nigel Hayes-Davis ~0)
+- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~186,9 : ~179,3
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~178,9 : ~179,3
 
 ---
 
