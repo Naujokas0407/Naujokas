@@ -1,10 +1,10 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 18 turas
-Pirmos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP @ BAR
-2. Jonas Valančiūnas (ZAL, C) – ~23,8 FP @ HTA
-3. Kevin Punter (BAR, G) – ~18,2 FP vs VIR
+2. Kevin Punter (BAR, G) – ~18,2 FP vs VIR
+3. Chima Moneke (CZV, F) – ~18,2 FP vs BES
 
 **📋 Siūloma sudėtis** (prognozė ~163,5 FP, dabartinė ~138,2 FP, **+25,2**)
 Startas: Aliou Diarra (C) ~24,7, Kevin Punter ~18,2, Chima Moneke ~18,2, Andres Feliz ~17,4, Alec Peters ~10,7
@@ -26,12 +26,12 @@ Pakeitimai: į startą – Aliou Diarra; iš starto – Dzanan Musa, Nigel Hayes
 ---
 
 ## HLA 2 Divizionas – Naujokas · 18 turas
-Pirmos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,5 FP @ RMB
 2. Dwayne Bacon (DUB, F) – ~20,4 FP @ ASV
-3. Daniel Oturu (HTA, C) – ~19,9 FP vs ZAL
+3. Sylvain Francisco (PAN, G) – ~17,8 FP @ BAY
 
 **📋 Siūloma sudėtis** (prognozė ~179,1 FP, dabartinė ~156,9 FP, **+22,2**)
 Startas: TJ Shorts II (C) ~26,5, Dwayne Bacon ~20,4, Daniel Oturu ~19,9, Sylvain Francisco ~17,8, Tadas Sedekerskis ~14,3
@@ -54,7 +54,7 @@ Pakeitimai: į startą – Dwayne Bacon; iš starto – Nigel Hayes-Davis, Jorda
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 18 turas
-Pirmos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
 
 **👑 Kapitonas**
 1. Mfiondu Kabengele (DUB, C) – ~24,6 FP @ ASV
@@ -80,7 +80,7 @@ Pakeitimai: į startą – Chima Moneke, Tyson Carter; iš starto – Isaac Bong
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 18 turas
-Pirmos rungtynės: 20:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,5 FP @ RMB
