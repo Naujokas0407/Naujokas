@@ -57,7 +57,7 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Nigel Hayes-
 - Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Collin Malcolm ~0)
 - Mike James (IST, G) ~16,3 FP vs MIL (vietoj Collin Malcolm ~0)
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~132 : ~147
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~132 : ~171,1
 
 ---
 
