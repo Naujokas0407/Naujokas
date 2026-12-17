@@ -7,8 +7,8 @@
 3. Chima Moneke (CZV, F) – ~18,2 FP vs BES
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~201,9 FP, dabartinė ~192,8 FP, **+9,1**)
-Startas: Jonas Valančiūnas (C) ~36,5, Jaron Blossomgame ~21, Dzanan Musa ~19, Chima Moneke ~18,2, Andres Feliz ~17,4
+**📋 Siūloma sudėtis** (prognozė ~216 FP, dabartinė ~206,9 FP, **+9,1**)
+Startas: Jonas Valančiūnas (C) ~36,5, Andres Feliz ~31,5, Jaron Blossomgame ~21, Dzanan Musa ~19, Chima Moneke ~18,2
 6-as: Aliou Diarra ~24,7
 Suolas: Kevin Punter ~18,2, Marcus Carr ~14,4, Tyson Carter ~14, Alec Peters ~10,7
 Out: Braxton Key (jau žaidė), Nigel Hayes-Davis, Josh Nebo
@@ -38,8 +38,8 @@ Iš Out į sudėtį – Kevin Punter; į Out – Nigel Hayes-Davis.
 3. Jordan Loyd (IST, G) – ~15,1 FP vs MIL
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~148,9 FP, dabartinė ~136,3 FP, **+12,6**)
-Startas: TJ Shorts II (C) ~26,5, Sylvain Francisco ~17,8, Tadas Sedekerskis ~14,3, Daniel Oturu ~12,5, Dwayne Bacon ~4,5
+**📋 Siūloma sudėtis** (prognozė ~132 FP, dabartinė ~119,4 FP, **+12,6**)
+Startas: TJ Shorts II (C) ~18, Sylvain Francisco ~17,8, Tadas Sedekerskis ~14,3, Daniel Oturu ~12,5, Dwayne Bacon ~4,5
 6-as: Bruno Fernando ~17,7
 Suolas: Jordan Loyd ~15,1, Tonye Jekiri ~14,9, Marcus Carr ~14,4, Tyson Carter ~14
 Out: Mbaye Ndiaye, Collin Malcolm, Nigel Hayes-Davis
@@ -57,7 +57,7 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Nigel Hayes-
 - Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Collin Malcolm ~0)
 - Mike James (IST, G) ~16,3 FP vs MIL (vietoj Collin Malcolm ~0)
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~148,9 : ~147
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~132 : ~147
 
 ---
 
@@ -70,8 +70,8 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Nigel Hayes-
 3. Tadas Sedekerskis (KBA, F) – ~14,3 FP vs PRS
 Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~125,1 FP, dabartinė ~123,2 FP, **+1,9**)
-Startas: Chima Moneke ~18,2, Andres Feliz ~17,4, Tadas Sedekerskis ~14,3, Tyson Carter ~14, Mfiondu Kabengele (C) ~11,5
+**📋 Siūloma sudėtis** (prognozė ~139,2 FP, dabartinė ~137,3 FP, **+1,9**)
+Startas: Andres Feliz ~31,5, Chima Moneke ~18,2, Tadas Sedekerskis ~14,3, Tyson Carter ~14, Mfiondu Kabengele (C) ~11,5
 6-as: Tonye Jekiri ~14,9
 Suolas: Codi Miller-McIntyre ~12,9, Kobi Simmons ~11,9, Isaac Bonga ~11,2, Kessler Edwards ~10,5
 Out: Armoni Brooks (jau žaidė), Nigel Hayes-Davis, Josh Nebo
@@ -98,8 +98,8 @@ Startinis penketas jau optimalus. ✅
 3. Marcus Carr (VIR, G) – ~14,4 FP @ BAR
 Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~173,3 FP, dabartinė ~167,1 FP, **+6,2**)
-Startas: TJ Shorts II (C) ~26,5, Theo Maledon ~25,7, Aliou Diarra ~24,7, Nikola Mirotic ~16, Mbaye Ndiaye ~13,8
+**📋 Siūloma sudėtis** (prognozė ~155,6 FP, dabartinė ~149,4 FP, **+6,2**)
+Startas: Theo Maledon ~26,5, Aliou Diarra ~24,7, TJ Shorts II (C) ~18, Nikola Mirotic ~14,5, Mbaye Ndiaye ~13,8
 6-as: Daniel Oturu ~12,5
 Suolas: Sylvain Francisco ~17,8, Marcus Carr ~14,4, Nikola Milutinov ~12, Isaac Bonga ~11,2
 Out: Braxton Key (jau žaidė), Alec Peters, Kyle Allman
