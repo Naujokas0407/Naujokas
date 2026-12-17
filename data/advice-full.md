@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP @ BAR
@@ -7,12 +7,12 @@
 3. Chima Moneke (CZV, F) – ~18,2 FP vs BES
 Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~162,6 FP, dabartinė ~150,8 FP, **+11,8**)
-Startas: Jonas Valančiūnas (C) ~23,8, Kevin Punter ~18,2, Chima Moneke ~18,2, Andres Feliz ~17,4, Alec Peters ~10,7
+**📋 Siūloma sudėtis** (prognozė ~160,3 FP, dabartinė ~150,8 FP, **+9,5**)
+Startas: Jonas Valančiūnas (C) ~23,8, Kevin Punter ~18,2, Chima Moneke ~18,2, Dzanan Musa ~13,9, Jaron Blossomgame ~9,7
 6-as: Aliou Diarra ~24,7
-Suolas: Marcus Carr ~14,4, Tyson Carter ~14, Dzanan Musa ~13,9, Jaron Blossomgame ~9,7
-Out: Nigel Hayes-Davis, Braxton Key, Josh Nebo
-Pakeitimai: į startą – Chima Moneke, Alec Peters, Kevin Punter; iš starto – Aliou Diarra, Dzanan Musa, Jaron Blossomgame.
+Suolas: Andres Feliz ~17,4, Marcus Carr ~14,4, Tyson Carter ~14, Alec Peters ~10,7
+Out: Braxton Key (jau žaidė), Nigel Hayes-Davis, Josh Nebo
+Pakeitimai: į startą – Chima Moneke, Kevin Punter; iš starto – Aliou Diarra, Andres Feliz.
 Iš Out į sudėtį – Kevin Punter; į Out – Nigel Hayes-Davis.
 6-u žaidėju (b-1) dėk Aliou Diarra vietoj Chima Moneke.
 
@@ -30,12 +30,12 @@ Iš Out į sudėtį – Kevin Punter; į Out – Nigel Hayes-Davis.
 ---
 
 ## HLA 2 Divizionas – Naujokas · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,5 FP @ RMB
-2. Dwayne Bacon (DUB, F) – ~20,4 FP @ ASV
-3. Sylvain Francisco (PAN, G) – ~17,8 FP @ BAY
+2. Sylvain Francisco (PAN, G) – ~17,8 FP @ BAY
+3. Bruno Fernando (IST, C) – ~17,7 FP vs MIL
 Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 
 **📋 Siūloma sudėtis** (prognozė ~172,2 FP, dabartinė ~159,5 FP, **+12,6**)
@@ -62,13 +62,13 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Nigel Hayes-
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
-1. Mfiondu Kabengele (DUB, C) – ~24,6 FP @ ASV
-2. Chima Moneke (CZV, F) – ~18,2 FP vs BES
-3. Andres Feliz (RMB, G) – ~17,4 FP vs VBC
-Dabartinis kapitonas Mfiondu Kabengele – geriausias pasirinkimas. ✅
+1. Chima Moneke (CZV, F) – ~18,2 FP vs BES
+2. Andres Feliz (RMB, G) – ~17,4 FP vs VBC
+3. Tonye Jekiri (PAR, C) – ~14,9 FP @ OLY
+Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
 
 **📋 Siūloma sudėtis** (prognozė ~153 FP, dabartinė ~149,4 FP, **+3,6**)
 Startas: Mfiondu Kabengele (C) ~24,6, Chima Moneke ~18,2, Andres Feliz ~17,4, Tadas Sedekerskis ~14,3, Tyson Carter ~14
@@ -91,7 +91,7 @@ Iš Out į sudėtį – Armoni Brooks; į Out – Kessler Edwards.
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:00, ketvirtadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 21:45, ketvirtadienis
 
 **👑 Kapitonas**
 1. TJ Shorts II (VBC, G) – ~26,5 FP @ RMB
@@ -103,7 +103,7 @@ Dabartinis kapitonas TJ Shorts II – geriausias pasirinkimas. ✅
 Startas: TJ Shorts II (C) ~26,5, Theo Maledon ~25,7, Aliou Diarra ~24,7, Nikola Mirotic ~16, Mbaye Ndiaye ~13,8
 6-as: Daniel Oturu ~19,9
 Suolas: Sylvain Francisco ~17,8, Marcus Carr ~14,4, Nikola Milutinov ~12, Isaac Bonga ~11,2
-Out: Alec Peters, Kyle Allman, Braxton Key
+Out: Braxton Key (jau žaidė), Alec Peters, Kyle Allman
 Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Alec Peters.
 Iš Out į sudėtį – Sylvain Francisco, Nikola Milutinov; į Out – Alec Peters, Kyle Allman.
 
@@ -112,8 +112,8 @@ Iš Out į sudėtį – Sylvain Francisco, Nikola Milutinov; į Out – Alec Pet
 - Sylvain Francisco: abejotinas
 
 **🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Braxton Key ~0)
-- Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Braxton Key ~0)
-- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Braxton Key ~0)
+- Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Kyle Allman ~9,8)
+- Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Kyle Allman ~9,8)
+- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Kyle Allman ~9,8)
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
