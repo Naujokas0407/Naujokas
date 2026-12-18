@@ -36,28 +36,27 @@ Iš Out į sudėtį – Kevin Punter; į Out – Nigel Hayes-Davis.
 1. Sylvain Francisco (PAN, G) – ~17,8 FP @ BAY
 2. Bruno Fernando (IST, C) – ~17,7 FP vs MIL
 3. Jordan Loyd (IST, G) – ~15,1 FP vs MIL
-Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
+Dabar kapitonas – Bruno Fernando (~17,7 FP). Siūlau keisti į Sylvain Francisco.
 
-**📋 Siūloma sudėtis** (prognozė ~132 FP, dabartinė ~119,4 FP, **+12,6**)
-Startas: TJ Shorts II (C) ~18, Sylvain Francisco ~17,8, Tadas Sedekerskis ~14,3, Daniel Oturu ~12,5, Dwayne Bacon ~4,5
-6-as: Bruno Fernando ~17,7
-Suolas: Jordan Loyd ~15,1, Tonye Jekiri ~14,9, Marcus Carr ~14,4, Tyson Carter ~14
-Out: Mbaye Ndiaye, Collin Malcolm, Nigel Hayes-Davis
-Pakeitimai: į startą – Sylvain Francisco, Tadas Sedekerskis; iš starto – Mbaye Ndiaye, Jordan Loyd.
-Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Nigel Hayes-Davis, Mbaye Ndiaye.
-6-u žaidėju (b-1) dėk Bruno Fernando vietoj Marcus Carr.
+**📋 Siūloma sudėtis** (prognozė ~137,6 FP, dabartinė ~126,4 FP, **+11,2**)
+Startas: TJ Shorts II ~18, Sylvain Francisco (C) ~17,8, Bruno Fernando ~17,7, Tadas Sedekerskis ~14,3, Mbaye Ndiaye ~13,8
+6-as: Jordan Loyd ~15,1
+Suolas: Tonye Jekiri ~14,9, Marcus Carr ~14,4, Daniel Oturu ~12,5, Dwayne Bacon ~4,5
+Out: Tyson Carter, Nigel Hayes-Davis, Collin Malcolm
+Pakeitimai: į startą – Tadas Sedekerskis, Sylvain Francisco; iš starto – Marcus Carr, Tyson Carter.
+Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Tyson Carter, Nigel Hayes-Davis.
 
 **🩹 Traumos**
-- Collin Malcolm: nežais
 - Dwayne Bacon: neaišku – šiuo metu sudėtyje!
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
+- Collin Malcolm: nežais
 
 **🛒 Laisvoji rinka**
-- Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Collin Malcolm ~0)
-- Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Collin Malcolm ~0)
-- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Collin Malcolm ~0)
+- Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Nigel Hayes-Davis ~0)
+- Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Nigel Hayes-Davis ~0)
+- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~132 : ~171,1
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~137,6 : ~171,1
 
 ---
 
