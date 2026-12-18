@@ -19,7 +19,7 @@ Iš Out į sudėtį – Kevin Punter; į Out – Nigel Hayes-Davis.
 **🩹 Traumos**
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
 - Braxton Key: neaišku
-- Kevin Punter: neaišku
+- Kevin Punter: questionable
 - Josh Nebo: nežais
 
 **🛒 Laisvoji rinka**
