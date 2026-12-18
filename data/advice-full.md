@@ -10,7 +10,6 @@ Kapitonas Jonas Valančiūnas jau žaidžia – šį turą keisti nebegalima.
 **🩹 Traumos**
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
 - Braxton Key: neaišku
-- Kevin Punter: questionable
 - Josh Nebo: nežais
 
 **🛒 Laisvoji rinka**
