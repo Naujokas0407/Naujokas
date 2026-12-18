@@ -107,7 +107,7 @@ Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Alec Peters.
 Iš Out į sudėtį – Sylvain Francisco, Nikola Milutinov; į Out – Alec Peters, Kyle Allman.
 
 **🩹 Traumos**
-- Braxton Key: neaišku
+- Braxton Key: nežais
 - Sylvain Francisco: abejotinas
 
 **🛒 Laisvoji rinka**
