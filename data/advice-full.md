@@ -22,7 +22,7 @@ Kapitonas Bruno Fernando jau žaidžia – šį turą keisti nebegalima.
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
 - Collin Malcolm: nežais
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~133,9 : ~171,1
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~128 : ~178,3
 
 ---
 
