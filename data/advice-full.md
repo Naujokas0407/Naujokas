@@ -51,7 +51,6 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Nigel Hayes-
 - Collin Malcolm: nežais
 - Dwayne Bacon: neaišku – šiuo metu sudėtyje!
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
-- Sylvain Francisco: abejotinas
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Collin Malcolm ~0)
