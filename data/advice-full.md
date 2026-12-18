@@ -67,15 +67,15 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Tyson Carter
 1. Chima Moneke (CZV, F) – ~18,2 FP vs BES
 2. Tonye Jekiri (PAR, C) – ~14,9 FP @ OLY
 3. Tadas Sedekerskis (KBA, F) – ~14,3 FP vs PRS
-Kapitonas Mfiondu Kabengele jau žaidžia – šį turą keisti nebegalima.
+Dabartinis kapitonas Chima Moneke – geriausias pasirinkimas. ✅
 
-**📋 Siūloma sudėtis** (prognozė ~139,2 FP, dabartinė ~137,3 FP, **+1,9**)
-Startas: Andres Feliz ~31,5, Chima Moneke ~18,2, Tadas Sedekerskis ~14,3, Tyson Carter ~14, Mfiondu Kabengele (C) ~11,5
+**📋 Siūloma sudėtis** (prognozė ~145,8 FP, dabartinė ~142,7 FP, **+3,1**)
+Startas: Andres Feliz ~31,5, Chima Moneke (C) ~18,2, Tadas Sedekerskis ~14,3, Tyson Carter ~14, Mfiondu Kabengele ~11,5
 6-as: Tonye Jekiri ~14,9
 Suolas: Codi Miller-McIntyre ~12,9, Kobi Simmons ~11,9, Isaac Bonga ~11,2, Kessler Edwards ~10,5
 Out: Armoni Brooks (jau žaidė), Nigel Hayes-Davis, Josh Nebo
-Startinis penketas jau optimalus. ✅
-6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Isaac Bonga.
+Pakeitimai: į startą – Tadas Sedekerskis, Tyson Carter; iš starto – Isaac Bonga, Kobi Simmons.
+6-u žaidėju (b-1) dėk Tonye Jekiri vietoj Tyson Carter.
 
 **🩹 Traumos**
 - Nigel Hayes-Davis: nežais
@@ -95,15 +95,16 @@ Startinis penketas jau optimalus. ✅
 1. Aliou Diarra (VIR, C) – ~24,7 FP @ BAR
 2. Sylvain Francisco (PAN, G) – ~17,8 FP @ BAY
 3. Marcus Carr (VIR, G) – ~14,4 FP @ BAR
-Kapitonas TJ Shorts II jau žaidžia – šį turą keisti nebegalima.
+Dabar kapitonas – Sylvain Francisco (~17,8 FP). Siūlau keisti į Aliou Diarra.
 
-**📋 Siūloma sudėtis** (prognozė ~155,6 FP, dabartinė ~149,4 FP, **+6,2**)
-Startas: Theo Maledon ~26,5, Aliou Diarra ~24,7, TJ Shorts II (C) ~18, Nikola Mirotic ~14,5, Mbaye Ndiaye ~13,8
-6-as: Daniel Oturu ~12,5
-Suolas: Sylvain Francisco ~17,8, Marcus Carr ~14,4, Nikola Milutinov ~12, Isaac Bonga ~11,2
+**📋 Siūloma sudėtis** (prognozė ~164,9 FP, dabartinė ~157,7 FP, **+7,2**)
+Startas: Theo Maledon ~26,5, Aliou Diarra (C) ~24,7, TJ Shorts II ~18, Nikola Mirotic ~14,5, Mbaye Ndiaye ~13,8
+6-as: Sylvain Francisco ~17,8
+Suolas: Marcus Carr ~14,4, Daniel Oturu ~12,5, Nikola Milutinov ~12, Isaac Bonga ~11,2
 Out: Braxton Key (jau žaidė), Alec Peters, Kyle Allman
-Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Alec Peters.
-Iš Out į sudėtį – Sylvain Francisco, Nikola Milutinov; į Out – Alec Peters, Kyle Allman.
+Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Sylvain Francisco.
+Iš Out į sudėtį – Nikola Milutinov; į Out – Alec Peters.
+6-u žaidėju (b-1) dėk Sylvain Francisco vietoj Marcus Carr.
 
 **🩹 Traumos**
 - Braxton Key: neaišku
