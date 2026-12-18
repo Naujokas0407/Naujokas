@@ -49,6 +49,7 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Nigel Hayes-
 
 **🩹 Traumos**
 - Collin Malcolm: nežais
+- Dwayne Bacon: neaišku – šiuo metu sudėtyje!
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
 - Sylvain Francisco: abejotinas
 
@@ -107,7 +108,7 @@ Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Alec Peters.
 Iš Out į sudėtį – Sylvain Francisco, Nikola Milutinov; į Out – Alec Peters, Kyle Allman.
 
 **🩹 Traumos**
-- Braxton Key: nežais
+- Braxton Key: neaišku
 - Sylvain Francisco: abejotinas
 
 **🛒 Laisvoji rinka**
