@@ -22,7 +22,7 @@ Kapitonas Bruno Fernando jau žaidžia – šį turą keisti nebegalima.
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
 - Collin Malcolm: nežais
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~127,7 : ~171,6
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~138,7 : ~171,6
 
 ---
 
@@ -32,9 +32,9 @@ Kapitonas Bruno Fernando jau žaidžia – šį turą keisti nebegalima.
 **👑 Kapitonas**
 Kapitonas Chima Moneke jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~138,2 FP, dabartinė ~138,2 FP)
-Startas: Andres Feliz ~31,5, Chima Moneke (C) ~18,2, Isaac Bonga ~17,5, Kobi Simmons ~11,9, Mfiondu Kabengele ~11,5
-6-as: Tyson Carter ~14
+**📋 Siūloma sudėtis** (prognozė ~160,8 FP, dabartinė ~160,8 FP)
+Startas: Andres Feliz ~31,5, Chima Moneke (C) ~24, Isaac Bonga ~17,5, Kobi Simmons ~11,9, Mfiondu Kabengele ~11,5
+6-as: Tyson Carter ~25
 Suolas: Tadas Sedekerskis ~14,3, Kessler Edwards ~10,5, Tonye Jekiri ~3, Codi Miller-McIntyre ~3
 Out: Armoni Brooks (jau žaidė), Nigel Hayes-Davis (jau žaidė), Josh Nebo (jau žaidė)
 Startinis penketas jau optimalus. ✅
