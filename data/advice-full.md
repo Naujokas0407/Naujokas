@@ -108,7 +108,6 @@ Iš Out į sudėtį – Sylvain Francisco, Nikola Milutinov; į Out – Alec Pet
 
 **🩹 Traumos**
 - Braxton Key: neaišku
-- Sylvain Francisco: abejotinas
 
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Kyle Allman ~9,8)
