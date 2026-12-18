@@ -1,5 +1,5 @@
 ## BN Fantasy 🏆 – Naujokas ™️ · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:30, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:30, penktadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP @ BAR
@@ -23,26 +23,26 @@ Iš Out į sudėtį – Kevin Punter; į Out – Nigel Hayes-Davis.
 - Josh Nebo: nežais
 
 **🛒 Laisvoji rinka**
-- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
 - Kevarrius Hayes (PAR, C) ~16 FP @ OLY (vietoj Nigel Hayes-Davis ~0)
 - Lonnie Walker IV (BES, G) ~15,6 FP @ CZV (vietoj Nigel Hayes-Davis ~0)
+- Tyler Dorsey (OLY, G) ~14,6 FP vs PAR (vietoj Nigel Hayes-Davis ~0)
 
 ---
 
 ## HLA 2 Divizionas – Naujokas · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:30, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:30, penktadienis
 
 **👑 Kapitonas**
 1. Sylvain Francisco (PAN, G) – ~17,8 FP @ BAY
-2. Bruno Fernando (IST, C) – ~17,7 FP vs MIL
-3. Jordan Loyd (IST, G) – ~15,1 FP vs MIL
-Dabar kapitonas – Bruno Fernando (~17,7 FP). Siūlau keisti į Sylvain Francisco.
+2. Tonye Jekiri (PAR, C) – ~14,9 FP @ OLY
+3. Marcus Carr (VIR, G) – ~14,4 FP @ BAR
+Kapitonas Bruno Fernando jau žaidžia – šį turą keisti nebegalima.
 
-**📋 Siūloma sudėtis** (prognozė ~137,6 FP, dabartinė ~126,4 FP, **+11,2**)
-Startas: TJ Shorts II ~18, Sylvain Francisco (C) ~17,8, Bruno Fernando ~17,7, Tadas Sedekerskis ~14,3, Mbaye Ndiaye ~13,8
+**📋 Siūloma sudėtis** (prognozė ~137,5 FP, dabartinė ~126,4 FP, **+11,2**)
+Startas: TJ Shorts II ~18, Sylvain Francisco ~17,8, Bruno Fernando (C) ~17,7, Tadas Sedekerskis ~14,3, Mbaye Ndiaye ~13,8
 6-as: Jordan Loyd ~15,1
 Suolas: Tonye Jekiri ~14,9, Marcus Carr ~14,4, Daniel Oturu ~12,5, Dwayne Bacon ~4,5
-Out: Tyson Carter, Nigel Hayes-Davis, Collin Malcolm
+Out: Collin Malcolm (jau žaidė), Tyson Carter, Nigel Hayes-Davis
 Pakeitimai: į startą – Tadas Sedekerskis, Sylvain Francisco; iš starto – Marcus Carr, Tyson Carter.
 Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Tyson Carter, Nigel Hayes-Davis.
 
@@ -54,14 +54,14 @@ Iš Out į sudėtį – Tonye Jekiri, Sylvain Francisco; į Out – Tyson Carter
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Nigel Hayes-Davis ~0)
 - Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Nigel Hayes-Davis ~0)
-- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
+- Lonnie Walker IV (BES, G) ~15,6 FP @ CZV (vietoj Nigel Hayes-Davis ~0)
 
-**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~137,6 : ~171,1
+**⚔️ Prieš HLA Fanazz ch0ice:** prognozė ~137,5 : ~171,1
 
 ---
 
 ## Bėdų turgus – Naujokas 4️⃣7️⃣ · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:30, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:30, penktadienis
 
 **👑 Kapitonas**
 1. Chima Moneke (CZV, F) – ~18,2 FP vs BES
@@ -84,12 +84,12 @@ Pakeitimai: į startą – Tadas Sedekerskis, Tyson Carter; iš starto – Isaac
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Nigel Hayes-Davis ~0)
 - Kenneth Faried (KBA, C) ~17,7 FP vs PRS (vietoj Nigel Hayes-Davis ~0)
-- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Nigel Hayes-Davis ~0)
+- Tyler Dorsey (OLY, G) ~14,6 FP vs PAR (vietoj Nigel Hayes-Davis ~0)
 
 ---
 
 ## Lupika Fantasy Lyga – Naujokas 7️⃣ · 18 turas
-⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 19:30, penktadienis
+⚠️ Turas jau prasidėjęs – žaidę ir dabar žaidžiantys žaidėjai lieka savo vietose, siūlymai tik likusiems. Kitos rungtynės: 20:30, penktadienis
 
 **👑 Kapitonas**
 1. Aliou Diarra (VIR, C) – ~24,7 FP @ BAR
@@ -97,13 +97,13 @@ Pakeitimai: į startą – Tadas Sedekerskis, Tyson Carter; iš starto – Isaac
 3. Marcus Carr (VIR, G) – ~14,4 FP @ BAR
 Dabar kapitonas – Sylvain Francisco (~17,8 FP). Siūlau keisti į Aliou Diarra.
 
-**📋 Siūloma sudėtis** (prognozė ~164,9 FP, dabartinė ~157,7 FP, **+7,2**)
+**📋 Siūloma sudėtis** (prognozė ~164,7 FP, dabartinė ~157,7 FP, **+7**)
 Startas: Theo Maledon ~26,5, Aliou Diarra (C) ~24,7, TJ Shorts II ~18, Nikola Mirotic ~14,5, Mbaye Ndiaye ~13,8
 6-as: Sylvain Francisco ~17,8
-Suolas: Marcus Carr ~14,4, Daniel Oturu ~12,5, Nikola Milutinov ~12, Isaac Bonga ~11,2
-Out: Braxton Key (jau žaidė), Alec Peters, Kyle Allman
+Suolas: Marcus Carr ~14,4, Daniel Oturu ~12,5, Nikola Milutinov ~12, Alec Peters ~10,7
+Out: Braxton Key (jau žaidė), Isaac Bonga, Kyle Allman
 Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Sylvain Francisco.
-Iš Out į sudėtį – Nikola Milutinov; į Out – Alec Peters.
+Iš Out į sudėtį – Nikola Milutinov; į Out – Isaac Bonga.
 6-u žaidėju (b-1) dėk Sylvain Francisco vietoj Marcus Carr.
 
 **🩹 Traumos**
@@ -112,6 +112,6 @@ Iš Out į sudėtį – Nikola Milutinov; į Out – Alec Peters.
 **🛒 Laisvoji rinka**
 - Jean Montero (OLY, G) ~23,6 FP vs PAR (vietoj Kyle Allman ~9,8)
 - Josh Nebo (BAR, C) ~17,9 FP vs VIR (vietoj Kyle Allman ~9,8)
-- Mike James (IST, G) ~16,3 FP vs MIL (vietoj Kyle Allman ~9,8)
+- Tyler Dorsey (OLY, G) ~14,6 FP vs PAR (vietoj Kyle Allman ~9,8)
 
 _Prognozė: žaidėjo sezono FP vidurkis × koeficientas (kapitonas ×2, startas ir 6-as ×1, suolas ×0,5, Out ×0). Traumuoti su „Nežais“ – 0._
