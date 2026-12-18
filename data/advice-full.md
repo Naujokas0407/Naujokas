@@ -18,7 +18,7 @@ Iš Out į sudėtį – Kevin Punter; į Out – Nigel Hayes-Davis.
 
 **🩹 Traumos**
 - Nigel Hayes-Davis: nežais – šiuo metu sudėtyje!
-- Braxton Key: nežais
+- Braxton Key: neaišku
 - Kevin Punter: neaišku
 - Josh Nebo: nežais
 
@@ -107,7 +107,7 @@ Pakeitimai: į startą – Mbaye Ndiaye; iš starto – Alec Peters.
 Iš Out į sudėtį – Sylvain Francisco, Nikola Milutinov; į Out – Alec Peters, Kyle Allman.
 
 **🩹 Traumos**
-- Braxton Key: nežais
+- Braxton Key: neaišku
 - Sylvain Francisco: abejotinas
 
 **🛒 Laisvoji rinka**
